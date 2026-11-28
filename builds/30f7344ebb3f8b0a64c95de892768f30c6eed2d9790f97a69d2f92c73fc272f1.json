@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "61615c3045c8aa6ab20f57cc35fcff8778998d57b12393734aeae69c07ea2e29",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:30f7344ebb3f8b0a64c95de892768f30c6eed2d9790f97a69d2f92c73fc272f1",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:30f7344ebb3f8b0a64c95de892768f30c6eed2d9790f97a69d2f92c73fc272f1",
+   "file": "mate-notification-daemon-common_1.29.0+git20261127.c1cce59-1menta1~deb13_all.deb",
+   "package": "mate-notification-daemon-common",
+   "sha256": "63f6be8a702499b0fdeefd24ed4b0189755c3e7385a39e3d883f4141087d6c28",
+   "size": 77732,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-30f7344ebb3f8b0a/mate-notification-daemon-common_1.29.0+git20261127.c1cce59-1menta1.deb13_all.deb",
+   "version": "1.29.0+git20261127.c1cce59-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:30f7344ebb3f8b0a64c95de892768f30c6eed2d9790f97a69d2f92c73fc272f1",
+   "file": "mate-notification-daemon_1.29.0+git20261127.c1cce59-1menta1~deb13_amd64.deb",
+   "package": "mate-notification-daemon",
+   "sha256": "3f121e2314d9466bb6f9432c1582d9cce408092d97785b19e32c3e44bcf278cd",
+   "size": 72992,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-30f7344ebb3f8b0a/mate-notification-daemon_1.29.0+git20261127.c1cce59-1menta1.deb13_amd64.deb",
+   "version": "1.29.0+git20261127.c1cce59-1menta1~deb13"
+  }
+ ],
+ "packaging_commit": "f3c454a142e1db89133d8a02ff28013dcce91e2f",
+ "schema_version": 1,
+ "source_package": "mate-notification-daemon",
+ "source_sha256": "a05dcf583ce91f0b7dde3399baf44c64b31309d53f18d689c6c8d4bb822cc3d7",
+ "target": "trixie",
+ "upstream_version": "1.29.0+git20261127.c1cce59",
+ "version": "1.29.0+git20261127.c1cce59-1menta1~deb13"
+}

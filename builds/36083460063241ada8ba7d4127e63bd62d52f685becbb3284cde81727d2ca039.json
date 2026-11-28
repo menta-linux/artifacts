@@ -1,0 +1,95 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "9d82accc578daf52a79a7f8fcf6d372fdcf5800005cf6ca248e75dcb10c2a46c",
+ "build_environment": "sid",
+ "build_id": "sha256:36083460063241ada8ba7d4127e63bd62d52f685becbb3284cde81727d2ca039",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "6 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 1 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 506 build dependencies come from permitted suites ['unstable']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 506 build dependencies (25 direct, 481 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 6 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:36083460063241ada8ba7d4127e63bd62d52f685becbb3284cde81727d2ca039",
+   "file": "libmatedict-dev_1.29.1+git20261127.c045dfb7-1menta1_amd64.deb",
+   "package": "libmatedict-dev",
+   "sha256": "aa7a1c2f34516bd49c5e046eaebf6da40841a56c4419f51cf6d47bab5213ea5e",
+   "size": 18672,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-36083460063241ad/libmatedict-dev_1.29.1+git20261127.c045dfb7-1menta1_amd64.deb",
+   "version": "1.29.1+git20261127.c045dfb7-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:36083460063241ada8ba7d4127e63bd62d52f685becbb3284cde81727d2ca039",
+   "file": "libmatedict6_1.29.1+git20261127.c045dfb7-1menta1_amd64.deb",
+   "package": "libmatedict6",
+   "sha256": "9865ee90af723500856bdd734d8c0acd0e7c46e8449c819b0f2e537b3f738b66",
+   "size": 54544,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-36083460063241ad/libmatedict6_1.29.1+git20261127.c045dfb7-1menta1_amd64.deb",
+   "version": "1.29.1+git20261127.c045dfb7-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:36083460063241ada8ba7d4127e63bd62d52f685becbb3284cde81727d2ca039",
+   "file": "mate-utils-common_1.29.1+git20261127.c045dfb7-1menta1_all.deb",
+   "package": "mate-utils-common",
+   "sha256": "1ac675f81d2246f3d146ba88b6f95f28a119a44f2e5db77cda5c213b9c67d6e1",
+   "size": 6627076,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-36083460063241ad/mate-utils-common_1.29.1+git20261127.c045dfb7-1menta1_all.deb",
+   "version": "1.29.1+git20261127.c045dfb7-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:36083460063241ada8ba7d4127e63bd62d52f685becbb3284cde81727d2ca039",
+   "file": "mate-utils_1.29.1+git20261127.c045dfb7-1menta1_amd64.deb",
+   "package": "mate-utils",
+   "sha256": "241ee151acf6b9e1256c9b1e4c1ecdab8c85a7d28f7682e8b137cbdb998237a9",
+   "size": 239376,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-36083460063241ad/mate-utils_1.29.1+git20261127.c045dfb7-1menta1_amd64.deb",
+   "version": "1.29.1+git20261127.c045dfb7-1menta1"
+  }
+ ],
+ "packaging_commit": "bc5c3052a46811959cddde23e78dc05af1586108",
+ "schema_version": 1,
+ "source_package": "mate-utils",
+ "source_sha256": "a3b196f086fbd118f14756798caa30d27a99b177148565e2c07dd44c68dd8722",
+ "target": "sid",
+ "upstream_version": "1.29.1+git20261127.c045dfb7",
+ "version": "1.29.1+git20261127.c045dfb7-1menta1"
+}

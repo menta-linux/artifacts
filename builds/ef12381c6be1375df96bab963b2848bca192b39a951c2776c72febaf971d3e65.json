@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "ed9f643fcb07de51a0454297f976538dc83f3797d95b1dda2b91fe5d03291377",
+ "build_environment": "sid",
+ "build_id": "sha256:ef12381c6be1375df96bab963b2848bca192b39a951c2776c72febaf971d3e65",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:ef12381c6be1375df96bab963b2848bca192b39a951c2776c72febaf971d3e65",
+   "file": "mate-notification-daemon-common_1.29.0+git20261127.c1cce59-1menta1_all.deb",
+   "package": "mate-notification-daemon-common",
+   "sha256": "5d4da6cbcd264ab4e17db58741fe3b03edda39f5e6e44ab3db87c4b968695778",
+   "size": 76988,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-ef12381c6be1375d/mate-notification-daemon-common_1.29.0+git20261127.c1cce59-1menta1_all.deb",
+   "version": "1.29.0+git20261127.c1cce59-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:ef12381c6be1375df96bab963b2848bca192b39a951c2776c72febaf971d3e65",
+   "file": "mate-notification-daemon_1.29.0+git20261127.c1cce59-1menta1_amd64.deb",
+   "package": "mate-notification-daemon",
+   "sha256": "5a27c8e8ea3c05490d2b7326c5d1b10fe2f197d92a4a64cbb9d15b23d81d7257",
+   "size": 72780,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-ef12381c6be1375d/mate-notification-daemon_1.29.0+git20261127.c1cce59-1menta1_amd64.deb",
+   "version": "1.29.0+git20261127.c1cce59-1menta1"
+  }
+ ],
+ "packaging_commit": "f3c454a142e1db89133d8a02ff28013dcce91e2f",
+ "schema_version": 1,
+ "source_package": "mate-notification-daemon",
+ "source_sha256": "a05dcf583ce91f0b7dde3399baf44c64b31309d53f18d689c6c8d4bb822cc3d7",
+ "target": "sid",
+ "upstream_version": "1.29.0+git20261127.c1cce59",
+ "version": "1.29.0+git20261127.c1cce59-1menta1"
+}

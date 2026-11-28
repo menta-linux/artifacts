@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "a2c14c1c62462927a1786b17309d6aec6d241d4d1be4741773d0338cc7e999c2",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:b98164e14e2947eb0f20225e74cd1711332e91cc26c43177983b5290f7b5e871",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:b98164e14e2947eb0f20225e74cd1711332e91cc26c43177983b5290f7b5e871",
+   "file": "mate-power-manager-common_1.29.1-1menta1~deb13_all.deb",
+   "package": "mate-power-manager-common",
+   "sha256": "743097bb7e5fa62efdf40182bfa88abd18eef3af20e9fb8857b31f741077f170",
+   "size": 6065604,
+   "source": "mate-power-manager",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b98164e14e2947eb/mate-power-manager-common_1.29.1-1menta1.deb13_all.deb",
+   "version": "1.29.1-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:b98164e14e2947eb0f20225e74cd1711332e91cc26c43177983b5290f7b5e871",
+   "file": "mate-power-manager_1.29.1-1menta1~deb13_amd64.deb",
+   "package": "mate-power-manager",
+   "sha256": "74484eb7277904d30917884914e2d3e71c4bfa13a07561d92d4e9a82ab685c59",
+   "size": 129040,
+   "source": "mate-power-manager",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b98164e14e2947eb/mate-power-manager_1.29.1-1menta1.deb13_amd64.deb",
+   "version": "1.29.1-1menta1~deb13"
+  }
+ ],
+ "packaging_commit": "ac363ab406c187bae3512f5abdb96a324a973072",
+ "schema_version": 1,
+ "source_package": "mate-power-manager",
+ "source_sha256": "2f3604ff1cb6ad8f6ac17780d042481fba6c29687e346029e5120fe5f34a2d8c",
+ "target": "trixie",
+ "upstream_version": "1.29.1",
+ "version": "1.29.1-1menta1~deb13"
+}

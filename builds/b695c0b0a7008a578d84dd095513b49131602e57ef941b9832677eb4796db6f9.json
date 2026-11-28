@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "11eb1bd145102883ff898dbf33e77fbab85e731422a048a6677b79f4ce2ea999",
+ "build_environment": "sid",
+ "build_id": "sha256:b695c0b0a7008a578d84dd095513b49131602e57ef941b9832677eb4796db6f9",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:b695c0b0a7008a578d84dd095513b49131602e57ef941b9832677eb4796db6f9",
+   "file": "mate-applets-common_1.28.1+git20261127.aaa27bcf-1menta1_all.deb",
+   "package": "mate-applets-common",
+   "sha256": "ce41148bbe92c6b4e395ab13b540558a41d914b084c390fb50c3ccd05a9753aa",
+   "size": 7564296,
+   "source": "mate-applets",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b695c0b0a7008a57/mate-applets-common_1.28.1+git20261127.aaa27bcf-1menta1_all.deb",
+   "version": "1.28.1+git20261127.aaa27bcf-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:b695c0b0a7008a578d84dd095513b49131602e57ef941b9832677eb4796db6f9",
+   "file": "mate-applets_1.28.1+git20261127.aaa27bcf-1menta1_amd64.deb",
+   "package": "mate-applets",
+   "sha256": "1ad6b144d47d041eddcde6d776cd89491d302a017a077725e04b70a6f5f34be6",
+   "size": 206780,
+   "source": "mate-applets",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b695c0b0a7008a57/mate-applets_1.28.1+git20261127.aaa27bcf-1menta1_amd64.deb",
+   "version": "1.28.1+git20261127.aaa27bcf-1menta1"
+  }
+ ],
+ "packaging_commit": "03051108d5fc473aeb21b52b498aebbdce616943",
+ "schema_version": 1,
+ "source_package": "mate-applets",
+ "source_sha256": "66349e15da9860fc1f4114fbc2601ec3b00484837d300a8f843eb51858effc6b",
+ "target": "sid",
+ "upstream_version": "1.28.1+git20261127.aaa27bcf",
+ "version": "1.28.1+git20261127.aaa27bcf-1menta1"
+}

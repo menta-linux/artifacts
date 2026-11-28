@@ -1,0 +1,64 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "30ec2f1cc9c9405c120b2314768dd6c5fe502122c303f921160f68bfede2aa0a",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:29349ada4e230d1858c72a3ca3e8c2d9c9b575ee22d21b6abbf4b3f82fc91f45",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:29349ada4e230d1858c72a3ca3e8c2d9c9b575ee22d21b6abbf4b3f82fc91f45",
+   "file": "libmatedict-dev_1.29.1+git20261127.c045dfb7-1menta1~deb13_amd64.deb",
+   "package": "libmatedict-dev",
+   "sha256": "120a7027937f7bb1f6e732cbe0b952d947c7953aa465cf522855166e34293557",
+   "size": 19212,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-29349ada4e230d18/libmatedict-dev_1.29.1+git20261127.c045dfb7-1menta1.deb13_amd64.deb",
+   "version": "1.29.1+git20261127.c045dfb7-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:29349ada4e230d1858c72a3ca3e8c2d9c9b575ee22d21b6abbf4b3f82fc91f45",
+   "file": "libmatedict6_1.29.1+git20261127.c045dfb7-1menta1~deb13_amd64.deb",
+   "package": "libmatedict6",
+   "sha256": "96c0ccea1f974d947f1ac6add11805e4feba50b3999cc85023c0b315c4612944",
+   "size": 53832,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-29349ada4e230d18/libmatedict6_1.29.1+git20261127.c045dfb7-1menta1.deb13_amd64.deb",
+   "version": "1.29.1+git20261127.c045dfb7-1menta1~deb13"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:29349ada4e230d1858c72a3ca3e8c2d9c9b575ee22d21b6abbf4b3f82fc91f45",
+   "file": "mate-utils-common_1.29.1+git20261127.c045dfb7-1menta1~deb13_all.deb",
+   "package": "mate-utils-common",
+   "sha256": "b39a362aacddb6896b51c83eae1530bac1f18446d27cd7293e0ab3791d9e0b11",
+   "size": 6548968,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-29349ada4e230d18/mate-utils-common_1.29.1+git20261127.c045dfb7-1menta1.deb13_all.deb",
+   "version": "1.29.1+git20261127.c045dfb7-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:29349ada4e230d1858c72a3ca3e8c2d9c9b575ee22d21b6abbf4b3f82fc91f45",
+   "file": "mate-utils_1.29.1+git20261127.c045dfb7-1menta1~deb13_amd64.deb",
+   "package": "mate-utils",
+   "sha256": "615b4679e67a4ae47c32c89f7af8b4c506084a0198fd69f57b6b7e3eb738fb9b",
+   "size": 231696,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-29349ada4e230d18/mate-utils_1.29.1+git20261127.c045dfb7-1menta1.deb13_amd64.deb",
+   "version": "1.29.1+git20261127.c045dfb7-1menta1~deb13"
+  }
+ ],
+ "packaging_commit": "bc5c3052a46811959cddde23e78dc05af1586108",
+ "schema_version": 1,
+ "source_package": "mate-utils",
+ "source_sha256": "a3b196f086fbd118f14756798caa30d27a99b177148565e2c07dd44c68dd8722",
+ "target": "trixie",
+ "upstream_version": "1.29.1+git20261127.c045dfb7",
+ "version": "1.29.1+git20261127.c045dfb7-1menta1~deb13"
+}
