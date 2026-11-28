@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "4a1e28c045980825b9c832c3aa63029f9695a4e41abd8fa0b9085fa9786e4ac5",
+ "build_environment": "sid",
+ "build_id": "sha256:c996bafb9f1b8b3e406379c99b70a7f87ae93b647010feec780417360e85f486",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:c996bafb9f1b8b3e406379c99b70a7f87ae93b647010feec780417360e85f486",
+   "file": "mate-control-center-common_1.29.1+git20261128.t1795874695.371d0247-1menta1_all.deb",
+   "package": "mate-control-center-common",
+   "sha256": "f24581643e97212f7e353a6a90d76a3f1f8a59a038f9a4aacd16eac067d12c4f",
+   "size": 2175332,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-c996bafb9f1b8b3e/mate-control-center-common_1.29.1+git20261128.t1795874695.371d0247-1menta1_all.deb",
+   "version": "1.29.1+git20261128.t1795874695.371d0247-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:c996bafb9f1b8b3e406379c99b70a7f87ae93b647010feec780417360e85f486",
+   "file": "mate-control-center_1.29.1+git20261128.t1795874695.371d0247-1menta1_amd64.deb",
+   "package": "mate-control-center",
+   "sha256": "9bc4ae45210a32380a35e9e5143a8c0e32cc2097780062953ad91872453c9a3e",
+   "size": 400724,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-c996bafb9f1b8b3e/mate-control-center_1.29.1+git20261128.t1795874695.371d0247-1menta1_amd64.deb",
+   "version": "1.29.1+git20261128.t1795874695.371d0247-1menta1"
+  }
+ ],
+ "packaging_commit": "88b7e4d2e29c7cc7cd0954f4de9f29278039de89",
+ "schema_version": 1,
+ "source_package": "mate-control-center",
+ "source_sha256": "e4e9bec0c228f7c9d32c96649162bfce629603864688e1a96027e12e6fb7faac",
+ "target": "sid",
+ "upstream_version": "1.29.1+git20261128.t1795874695.371d0247",
+ "version": "1.29.1+git20261128.t1795874695.371d0247-1menta1"
+}
