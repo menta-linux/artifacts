@@ -1,0 +1,86 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "fe9a216e718c4dda0972f25fc3e77a9171d70c086fb75e33ff775f9e48ee557a",
+ "build_environment": "sid",
+ "build_id": "sha256:32fbd3755aa457fc038f2f5458b70f95dbffa61fe6d2a10c13b37dbf13428ba8",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:32fbd3755aa457fc038f2f5458b70f95dbffa61fe6d2a10c13b37dbf13428ba8",
+   "file": "gir1.2-libxfce4windowing-0.0_4.20.7-1menta1_amd64.deb",
+   "package": "gir1.2-libxfce4windowing-0.0",
+   "sha256": "df94b816d82c35f1be2b528f5a4a7cf4421335f2292e2de64c4941ef1aa17110",
+   "size": 51240,
+   "source": "libxfce4windowing",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-32fbd3755aa457fc/gir1.2-libxfce4windowing-0.0_4.20.7-1menta1_amd64.deb",
+   "version": "4.20.7-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:32fbd3755aa457fc038f2f5458b70f95dbffa61fe6d2a10c13b37dbf13428ba8",
+   "file": "gir1.2-libxfce4windowingui-0.0_4.20.7-1menta1_amd64.deb",
+   "package": "gir1.2-libxfce4windowingui-0.0",
+   "sha256": "bec1667480ac0ba1fd14782151931af5d3baa10392dc585e30ff1fa2f12c033d",
+   "size": 46588,
+   "source": "libxfce4windowing",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-32fbd3755aa457fc/gir1.2-libxfce4windowingui-0.0_4.20.7-1menta1_amd64.deb",
+   "version": "4.20.7-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:32fbd3755aa457fc038f2f5458b70f95dbffa61fe6d2a10c13b37dbf13428ba8",
+   "file": "libxfce4windowing-0-0_4.20.7-1menta1_amd64.deb",
+   "package": "libxfce4windowing-0-0",
+   "sha256": "cb804299cc219f89efc17a22456f8a0cb216a8eff835d9b4ab1ee52acb1121fd",
+   "size": 116900,
+   "source": "libxfce4windowing",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-32fbd3755aa457fc/libxfce4windowing-0-0_4.20.7-1menta1_amd64.deb",
+   "version": "4.20.7-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:32fbd3755aa457fc038f2f5458b70f95dbffa61fe6d2a10c13b37dbf13428ba8",
+   "file": "libxfce4windowing-0-dev_4.20.7-1menta1_amd64.deb",
+   "package": "libxfce4windowing-0-dev",
+   "sha256": "1b5c4bdf7e91647d6f3b07214bb4ed4736ccf4d88df91063daf1b72cef836c1c",
+   "size": 106512,
+   "source": "libxfce4windowing",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-32fbd3755aa457fc/libxfce4windowing-0-dev_4.20.7-1menta1_amd64.deb",
+   "version": "4.20.7-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:32fbd3755aa457fc038f2f5458b70f95dbffa61fe6d2a10c13b37dbf13428ba8",
+   "file": "libxfce4windowing-common_4.20.7-1menta1_all.deb",
+   "package": "libxfce4windowing-common",
+   "sha256": "077c231ea98c60d92506253c941a1d552cd6bb88ea947650ecc426572b298ee3",
+   "size": 63188,
+   "source": "libxfce4windowing",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-32fbd3755aa457fc/libxfce4windowing-common_4.20.7-1menta1_all.deb",
+   "version": "4.20.7-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:32fbd3755aa457fc038f2f5458b70f95dbffa61fe6d2a10c13b37dbf13428ba8",
+   "file": "libxfce4windowingui-0-0_4.20.7-1menta1_amd64.deb",
+   "package": "libxfce4windowingui-0-0",
+   "sha256": "47047eed81bb137c9dc8c0011581de5fa52edfb49cece851f819c1cc9db3824a",
+   "size": 58492,
+   "source": "libxfce4windowing",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-32fbd3755aa457fc/libxfce4windowingui-0-0_4.20.7-1menta1_amd64.deb",
+   "version": "4.20.7-1menta1"
+  }
+ ],
+ "packaging_commit": "e9d60b24b35d0a84a1a4fe959d76d7560cb458a3",
+ "schema_version": 1,
+ "source_package": "libxfce4windowing",
+ "source_sha256": "01320b279648ab5b13263f8d260bc5958be599e1eaac77c4503598dfcf96c8bb",
+ "target": "sid",
+ "upstream_version": "4.20.7",
+ "version": "4.20.7-1menta1"
+}

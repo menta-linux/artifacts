@@ -1,0 +1,64 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "fb2bc502c014f5ee3f436f8c684fc7e041a7d12ce364486c03733314a7cb944c",
+ "build_environment": "sid",
+ "build_id": "sha256:8ab8222b515bf99476c247da5db999559b50b5f7539faf846cbb72485ba3c5ab",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:8ab8222b515bf99476c247da5db999559b50b5f7539faf846cbb72485ba3c5ab",
+   "file": "libmarco-dev_1.29.1-1menta1_amd64.deb",
+   "package": "libmarco-dev",
+   "sha256": "766e0a2390c5e462c390d9b5954bbeaab5cb0017fe42accb6ab03b1ee6ec5b4e",
+   "size": 29328,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-8ab8222b515bf994/libmarco-dev_1.29.1-1menta1_amd64.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:8ab8222b515bf99476c247da5db999559b50b5f7539faf846cbb72485ba3c5ab",
+   "file": "libmarco-private2_1.29.1-1menta1_amd64.deb",
+   "package": "libmarco-private2",
+   "sha256": "d5aad87a4563b910ddc2c9c6d3aeb7c09cac23cb3cba55e9061aca33ca92436d",
+   "size": 288972,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-8ab8222b515bf994/libmarco-private2_1.29.1-1menta1_amd64.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:8ab8222b515bf99476c247da5db999559b50b5f7539faf846cbb72485ba3c5ab",
+   "file": "marco-common_1.29.1-1menta1_all.deb",
+   "package": "marco-common",
+   "sha256": "47ea7e689128e33005cb71f22d85573c332771271002f7299c8f3782a09a8121",
+   "size": 734824,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-8ab8222b515bf994/marco-common_1.29.1-1menta1_all.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:8ab8222b515bf99476c247da5db999559b50b5f7539faf846cbb72485ba3c5ab",
+   "file": "marco_1.29.1-1menta1_amd64.deb",
+   "package": "marco",
+   "sha256": "952521f38ede82403f5bc0344274cdd743652607d82d0c4dedc508f9e831a756",
+   "size": 39332,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-8ab8222b515bf994/marco_1.29.1-1menta1_amd64.deb",
+   "version": "1.29.1-1menta1"
+  }
+ ],
+ "packaging_commit": "371005b241d5b14032b4fb54f9fa2fe13d1f07d9",
+ "schema_version": 1,
+ "source_package": "marco",
+ "source_sha256": "94066fff18837179a08b3400960bb80602d912363c134743d3c24f802ab940ed",
+ "target": "sid",
+ "upstream_version": "1.29.1",
+ "version": "1.29.1-1menta1"
+}
