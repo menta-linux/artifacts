@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "20f70c635f9fb47d38d211403bf99d96d934ab610e5d025f7a16dc457d140360",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:99380b1794cfe345ae23196ded68597d96a1b3183eab91b4551e0c1f513a8bea",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:99380b1794cfe345ae23196ded68597d96a1b3183eab91b4551e0c1f513a8bea",
+   "file": "mate-notification-daemon-common_1.29.0+git20261127.t1795793903.c1cce59-1menta1~deb13_all.deb",
+   "package": "mate-notification-daemon-common",
+   "sha256": "7a88fcbdbade5529c1938346c6821393e2121b3d584dfceb71ac8c8366667040",
+   "size": 77732,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-99380b1794cfe345/mate-notification-daemon-common_1.29.0+git20261127.t1795793903.c1cce59-1menta1.deb13_all.deb",
+   "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:99380b1794cfe345ae23196ded68597d96a1b3183eab91b4551e0c1f513a8bea",
+   "file": "mate-notification-daemon_1.29.0+git20261127.t1795793903.c1cce59-1menta1~deb13_amd64.deb",
+   "package": "mate-notification-daemon",
+   "sha256": "2f42dc95b424103cdf4326a2e329cb7988b87fede27bd412e09b546c31fd42aa",
+   "size": 73008,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-99380b1794cfe345/mate-notification-daemon_1.29.0+git20261127.t1795793903.c1cce59-1menta1.deb13_amd64.deb",
+   "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1~deb13"
+  }
+ ],
+ "packaging_commit": "f3c454a142e1db89133d8a02ff28013dcce91e2f",
+ "schema_version": 1,
+ "source_package": "mate-notification-daemon",
+ "source_sha256": "6622e59e36646a36767ea30c013352b77e646617b32a793ee19f19884d768260",
+ "target": "trixie",
+ "upstream_version": "1.29.0+git20261127.t1795793903.c1cce59",
+ "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1~deb13"
+}

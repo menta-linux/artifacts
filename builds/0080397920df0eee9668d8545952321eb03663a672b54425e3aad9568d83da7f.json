@@ -1,0 +1,95 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "c0d3b950d1e6a489bb0e6f95b24049d651ccf4afaa30174cd81063e42b6ab362",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:0080397920df0eee9668d8545952321eb03663a672b54425e3aad9568d83da7f",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "6 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 1 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 507 build dependencies come from permitted suites ['trixie']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 507 build dependencies (25 direct, 482 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 6 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:0080397920df0eee9668d8545952321eb03663a672b54425e3aad9568d83da7f",
+   "file": "libmatedict-dev_1.29.1+git20261127.t1795744120.c045dfb7-1menta1~deb13_amd64.deb",
+   "package": "libmatedict-dev",
+   "sha256": "97331b682d648a355a6d9008b6c8d9eb449f33c526d27422261a7c2ab6a3f64a",
+   "size": 19228,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0080397920df0eee/libmatedict-dev_1.29.1+git20261127.t1795744120.c045dfb7-1menta1.deb13_amd64.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:0080397920df0eee9668d8545952321eb03663a672b54425e3aad9568d83da7f",
+   "file": "libmatedict6_1.29.1+git20261127.t1795744120.c045dfb7-1menta1~deb13_amd64.deb",
+   "package": "libmatedict6",
+   "sha256": "6f802894b0e01786c624b79bda27752e3d91d9c7416f80c5e288bac65f4a0c86",
+   "size": 53852,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0080397920df0eee/libmatedict6_1.29.1+git20261127.t1795744120.c045dfb7-1menta1.deb13_amd64.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~deb13"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:0080397920df0eee9668d8545952321eb03663a672b54425e3aad9568d83da7f",
+   "file": "mate-utils-common_1.29.1+git20261127.t1795744120.c045dfb7-1menta1~deb13_all.deb",
+   "package": "mate-utils-common",
+   "sha256": "875a675c2a229cce7636aa76979a8cfc83dbab1ae213eeea6342f13cc7e1b617",
+   "size": 6549064,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0080397920df0eee/mate-utils-common_1.29.1+git20261127.t1795744120.c045dfb7-1menta1.deb13_all.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:0080397920df0eee9668d8545952321eb03663a672b54425e3aad9568d83da7f",
+   "file": "mate-utils_1.29.1+git20261127.t1795744120.c045dfb7-1menta1~deb13_amd64.deb",
+   "package": "mate-utils",
+   "sha256": "1fe19904c862f85a96b01d68e285e9d077f1b34c13ea9772dd137e53a38f5f4c",
+   "size": 231712,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0080397920df0eee/mate-utils_1.29.1+git20261127.t1795744120.c045dfb7-1menta1.deb13_amd64.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~deb13"
+  }
+ ],
+ "packaging_commit": "bc5c3052a46811959cddde23e78dc05af1586108",
+ "schema_version": 1,
+ "source_package": "mate-utils",
+ "source_sha256": "00322d4d81fedc1c2719379dbe4bbb73ec69943b7f882065995841685456d35e",
+ "target": "trixie",
+ "upstream_version": "1.29.1+git20261127.t1795744120.c045dfb7",
+ "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~deb13"
+}

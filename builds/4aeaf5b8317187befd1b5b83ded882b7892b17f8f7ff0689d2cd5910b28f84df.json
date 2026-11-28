@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "80cc31b760cc18a17c9c299ef8792d9f3cf179b2c247f999e4109299387130c8",
+ "build_environment": "sid",
+ "build_id": "sha256:4aeaf5b8317187befd1b5b83ded882b7892b17f8f7ff0689d2cd5910b28f84df",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:4aeaf5b8317187befd1b5b83ded882b7892b17f8f7ff0689d2cd5910b28f84df",
+   "file": "mate-notification-daemon-common_1.29.0+git20261127.t1795793903.c1cce59-1menta1_all.deb",
+   "package": "mate-notification-daemon-common",
+   "sha256": "e8d2f64370d592bb6a6fdeb6c3695e448c7d9d3dc20b0e52e850ce93479b2e57",
+   "size": 77028,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-4aeaf5b8317187be/mate-notification-daemon-common_1.29.0+git20261127.t1795793903.c1cce59-1menta1_all.deb",
+   "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:4aeaf5b8317187befd1b5b83ded882b7892b17f8f7ff0689d2cd5910b28f84df",
+   "file": "mate-notification-daemon_1.29.0+git20261127.t1795793903.c1cce59-1menta1_amd64.deb",
+   "package": "mate-notification-daemon",
+   "sha256": "eff9cf3ec2e737704226999cd37156ffdafb5c1b089bd9de738d443bb75597a3",
+   "size": 72792,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-4aeaf5b8317187be/mate-notification-daemon_1.29.0+git20261127.t1795793903.c1cce59-1menta1_amd64.deb",
+   "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1"
+  }
+ ],
+ "packaging_commit": "f3c454a142e1db89133d8a02ff28013dcce91e2f",
+ "schema_version": 1,
+ "source_package": "mate-notification-daemon",
+ "source_sha256": "6622e59e36646a36767ea30c013352b77e646617b32a793ee19f19884d768260",
+ "target": "sid",
+ "upstream_version": "1.29.0+git20261127.t1795793903.c1cce59",
+ "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1"
+}
