@@ -1,0 +1,128 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "2fb49e1d37e6b06b1f94abda84fc92cddfd8e5ea55d1a47fe31f9c660e9bee61",
+ "build_environment": "sid",
+ "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "9 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 1 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 451 build dependencies come from permitted suites ['unstable']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 451 build dependencies (20 direct, 431 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 9 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "gir1.2-matedesktop-2.0_1.29.3-1menta1_amd64.deb",
+   "package": "gir1.2-matedesktop-2.0",
+   "sha256": "e98c9edf8fadaa60d8b29ff24de9a31a5d912fba164813fb1987c61564f1317e",
+   "size": 22228,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/gir1.2-matedesktop-2.0_1.29.3-1menta1_amd64.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "libmate-desktop-2-17t64_1.29.3-1menta1_amd64.deb",
+   "package": "libmate-desktop-2-17t64",
+   "sha256": "6508e10c61c8837e3782aff81c1006ce5ec998d4e38dc24a0f80e726043dbb4c",
+   "size": 130480,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/libmate-desktop-2-17t64_1.29.3-1menta1_amd64.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "libmate-desktop-dev_1.29.3-1menta1_amd64.deb",
+   "package": "libmate-desktop-dev",
+   "sha256": "fde7b386da3ce5f1250ee655e578fb6a182298ca19561e333b6e3511a9cbc971",
+   "size": 47632,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/libmate-desktop-dev_1.29.3-1menta1_amd64.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "libmate-desktop-doc_1.29.3-1menta1_all.deb",
+   "package": "libmate-desktop-doc",
+   "sha256": "19bc2c55968dd7436ed89a8a599f1a1c9eb2774b9eea6a3115320ad966b56e5d",
+   "size": 37832,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/libmate-desktop-doc_1.29.3-1menta1_all.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "mate-desktop-common_1.29.3-1menta1_all.deb",
+   "package": "mate-desktop-common",
+   "sha256": "6ef2202bf8309bde9414466f18b5f45deb4fe97c50a19c15a3a8805743cb6a0b",
+   "size": 530976,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/mate-desktop-common_1.29.3-1menta1_all.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "mate-desktop_1.29.3-1menta1_amd64.deb",
+   "package": "mate-desktop",
+   "sha256": "7ec3ee0fddf17966a31a8d0d2b00ebafe1433215dd6993d8072b068ad87dc051",
+   "size": 32156,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/mate-desktop_1.29.3-1menta1_amd64.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "mate-wayland-protocols_1.29.3-1menta1_all.deb",
+   "package": "mate-wayland-protocols",
+   "sha256": "1909818b524d41a71557ee880ad2859c4d240a364c706c86b23e197b2981e83d",
+   "size": 17468,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/mate-wayland-protocols_1.29.3-1menta1_all.deb",
+   "version": "1.29.3-1menta1"
+  }
+ ],
+ "packaging_commit": "29c2bcee5fbcc9bdd2bd8f4e288d72e353156b4c",
+ "schema_version": 1,
+ "source_package": "mate-desktop",
+ "source_sha256": "d9262551365bf4ad24d8f28271f729a1fcc889f7688be34f658707da2c098992",
+ "target": "sid",
+ "upstream_version": "1.29.3",
+ "version": "1.29.3-1menta1"
+}

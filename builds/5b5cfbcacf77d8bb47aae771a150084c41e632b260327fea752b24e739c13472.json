@@ -1,0 +1,97 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "a52bfb5821191ea3c275ea51e0d74d99379d2b5cc8368f1514b0e4f2547cd1d9",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:5b5cfbcacf77d8bb47aae771a150084c41e632b260327fea752b24e739c13472",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:5b5cfbcacf77d8bb47aae771a150084c41e632b260327fea752b24e739c13472",
+   "file": "gir1.2-matedesktop-2.0_1.29.3-1menta1~deb13_amd64.deb",
+   "package": "gir1.2-matedesktop-2.0",
+   "sha256": "f5583f18b53cda80d6be3f8db0092dab68b0f985ac8881b902b1ff73324cd962",
+   "size": 23140,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-5b5cfbcacf77d8bb/gir1.2-matedesktop-2.0_1.29.3-1menta1.deb13_amd64.deb",
+   "version": "1.29.3-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:5b5cfbcacf77d8bb47aae771a150084c41e632b260327fea752b24e739c13472",
+   "file": "libmate-desktop-2-17t64_1.29.3-1menta1~deb13_amd64.deb",
+   "package": "libmate-desktop-2-17t64",
+   "sha256": "727c4c0bd8b0e0aadaf8cffeb9e96312859683f5c92631a6e7945dde074b6c05",
+   "size": 124340,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-5b5cfbcacf77d8bb/libmate-desktop-2-17t64_1.29.3-1menta1.deb13_amd64.deb",
+   "version": "1.29.3-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:5b5cfbcacf77d8bb47aae771a150084c41e632b260327fea752b24e739c13472",
+   "file": "libmate-desktop-dev_1.29.3-1menta1~deb13_amd64.deb",
+   "package": "libmate-desktop-dev",
+   "sha256": "55cc184b6f8f7d6ea2e83b60a2821d37cca00eb0eceb0a1b6e7911d0afb30538",
+   "size": 48600,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-5b5cfbcacf77d8bb/libmate-desktop-dev_1.29.3-1menta1.deb13_amd64.deb",
+   "version": "1.29.3-1menta1~deb13"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:5b5cfbcacf77d8bb47aae771a150084c41e632b260327fea752b24e739c13472",
+   "file": "libmate-desktop-doc_1.29.3-1menta1~deb13_all.deb",
+   "package": "libmate-desktop-doc",
+   "sha256": "98e497245d4975956e3dc94b5d2454642a4c3180906efa8840a8c27f6de98fa9",
+   "size": 38816,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-5b5cfbcacf77d8bb/libmate-desktop-doc_1.29.3-1menta1.deb13_all.deb",
+   "version": "1.29.3-1menta1~deb13"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:5b5cfbcacf77d8bb47aae771a150084c41e632b260327fea752b24e739c13472",
+   "file": "mate-desktop-common_1.29.3-1menta1~deb13_all.deb",
+   "package": "mate-desktop-common",
+   "sha256": "ca02242fce842017b43d2a02fcb83acb7560d477def6a2fcb84a257f1fa2938b",
+   "size": 531980,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-5b5cfbcacf77d8bb/mate-desktop-common_1.29.3-1menta1.deb13_all.deb",
+   "version": "1.29.3-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:5b5cfbcacf77d8bb47aae771a150084c41e632b260327fea752b24e739c13472",
+   "file": "mate-desktop_1.29.3-1menta1~deb13_amd64.deb",
+   "package": "mate-desktop",
+   "sha256": "415e9b2be9407c9de6714bf5314f912d3ef4d6ea65b05a3bca3592a6d87b81c0",
+   "size": 33244,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-5b5cfbcacf77d8bb/mate-desktop_1.29.3-1menta1.deb13_amd64.deb",
+   "version": "1.29.3-1menta1~deb13"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:5b5cfbcacf77d8bb47aae771a150084c41e632b260327fea752b24e739c13472",
+   "file": "mate-wayland-protocols_1.29.3-1menta1~deb13_all.deb",
+   "package": "mate-wayland-protocols",
+   "sha256": "71ed104bf8a0a820cef85de4677f3c336c1b7e19d328dbf648db7bacac062254",
+   "size": 18436,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-5b5cfbcacf77d8bb/mate-wayland-protocols_1.29.3-1menta1.deb13_all.deb",
+   "version": "1.29.3-1menta1~deb13"
+  }
+ ],
+ "packaging_commit": "29c2bcee5fbcc9bdd2bd8f4e288d72e353156b4c",
+ "schema_version": 1,
+ "source_package": "mate-desktop",
+ "source_sha256": "d9262551365bf4ad24d8f28271f729a1fcc889f7688be34f658707da2c098992",
+ "target": "trixie",
+ "upstream_version": "1.29.3",
+ "version": "1.29.3-1menta1~deb13"
+}

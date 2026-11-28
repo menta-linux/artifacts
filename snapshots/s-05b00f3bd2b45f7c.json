@@ -1,0 +1,696 @@
+{
+ "base": "sid",
+ "builds": [
+  "sha256:295f8f78b7166809326a76e84bf36169e2702f1edd34106328d919c9a8598fa0",
+  "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+  "sha256:2f0cfbbc8eb8abb67f292f262e043d8522716563cdbec49b51d24f916ffb6c92",
+  "sha256:301c17f75a86cff78644a4f5c47f6e6e734b3055bcc3801fd3b5a85918eabe3b",
+  "sha256:3edf297a317fdc5e70e3ea410cb15116069872ab1e5bb5ca910d3c87d18293a4",
+  "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+  "sha256:480f0735ed16daa7f05a5689b930e4417b77e67d65197eb276966bf35147d40f",
+  "sha256:4aeaf5b8317187befd1b5b83ded882b7892b17f8f7ff0689d2cd5910b28f84df",
+  "sha256:5185b46552af7f01ff3d2fd0f6ccd62c46fdfd54efa9219c003849343737d2af",
+  "sha256:5bc91f166da7cc8566bf9f1e4a45b1ed097289129de4ea2d4d2a4d5ab6c7dc40",
+  "sha256:6d8a5754ef17cc623fe97e15379978b67efbc5003001a0d76126045c4d4639ef",
+  "sha256:8499e219a14a2b46858594869e32b49d58d39c961345fc3f662829b81c3a0dc2",
+  "sha256:867e5a4aa3948ba9d70ce6a76403351e854b1fc3ab59ba38b697d16b37866b93",
+  "sha256:9d12c52e7c842e9aea02e5c5e8ddd1fe93a5da2a10dc324db4858cdcea29ccbf",
+  "sha256:b1db833dc49902584fb4f0497ea863989666e2ce51a291b8c698e05c6b13ccde",
+  "sha256:bc3954b2e4266fa1838193c63aeace5cb2e064c9a0a370ba951949d8577856ca",
+  "sha256:c996bafb9f1b8b3e406379c99b70a7f87ae93b647010feec780417360e85f486",
+  "sha256:cbf4818e2a83055701ca4a9c2fc97a0d331e8cc069e88683b71e0c90e3ff21d5",
+  "sha256:e4da936d6a4314b4da05723e10c2c5fc1b8fcf46010b970fe1a445e8204ffd0a"
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:867e5a4aa3948ba9d70ce6a76403351e854b1fc3ab59ba38b697d16b37866b93",
+   "file": "caja_1.29.2-1menta1_amd64.deb",
+   "package": "caja",
+   "sha256": "15c80ab53139d320130d5b3357633575cf662d4f92162f338ba2fa05fefbb3a8",
+   "size": 902448,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-867e5a4aa3948ba9/caja_1.29.2-1menta1_amd64.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:867e5a4aa3948ba9d70ce6a76403351e854b1fc3ab59ba38b697d16b37866b93",
+   "file": "caja-common_1.29.2-1menta1_all.deb",
+   "package": "caja-common",
+   "sha256": "345af35c1c3a633a872b6807a0a6f5c279501149103c4bb958564d1a0a8e8796",
+   "size": 2375704,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-867e5a4aa3948ba9/caja-common_1.29.2-1menta1_all.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:867e5a4aa3948ba9d70ce6a76403351e854b1fc3ab59ba38b697d16b37866b93",
+   "file": "gir1.2-caja-2.0_1.29.2-1menta1_amd64.deb",
+   "package": "gir1.2-caja-2.0",
+   "sha256": "59f17441baabde78a09ec75417065574535748e1638646ca6f076c8a937debac",
+   "size": 23796,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-867e5a4aa3948ba9/gir1.2-caja-2.0_1.29.2-1menta1_amd64.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "gir1.2-gtklayershell-0.1_0.10.1-1menta1_amd64.deb",
+   "package": "gir1.2-gtklayershell-0.1",
+   "sha256": "da1af0746da59aaecb7bf50699b1981fd1dbc7dc6794b4c04b4dd3c4b412f0a5",
+   "size": 8564,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/gir1.2-gtklayershell-0.1_0.10.1-1menta1_amd64.deb",
+   "version": "0.10.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "gir1.2-matedesktop-2.0_1.29.3-1menta1_amd64.deb",
+   "package": "gir1.2-matedesktop-2.0",
+   "sha256": "e98c9edf8fadaa60d8b29ff24de9a31a5d912fba164813fb1987c61564f1317e",
+   "size": 22228,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/gir1.2-matedesktop-2.0_1.29.3-1menta1_amd64.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:b1db833dc49902584fb4f0497ea863989666e2ce51a291b8c698e05c6b13ccde",
+   "file": "gir1.2-matepanelapplet-4.0_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_amd64.deb",
+   "package": "gir1.2-matepanelapplet-4.0",
+   "sha256": "c6fa8cf218776a94449e1c6c60e8ec90907fe9992d3bb567abab020dfefe3bec",
+   "size": 25560,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b1db833dc4990258/gir1.2-matepanelapplet-4.0_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_amd64.deb",
+   "version": "1.29.2+git20261127.t1795763851.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "gtk-layer-shell-doc_0.10.1-1menta1_all.deb",
+   "package": "gtk-layer-shell-doc",
+   "sha256": "55a98520cdf94fe1459648c658598041644684fc448fa7aaf69bb9e520ff62e6",
+   "size": 20144,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/gtk-layer-shell-doc_0.10.1-1menta1_all.deb",
+   "version": "0.10.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "gtk-layer-shell-examples_0.10.1-1menta1_amd64.deb",
+   "package": "gtk-layer-shell-examples",
+   "sha256": "f9af7a40b6bbe4c48fd0e7ebb80a2faff89041e0380e290115ac6cbc19562731",
+   "size": 24604,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/gtk-layer-shell-examples_0.10.1-1menta1_amd64.deb",
+   "version": "0.10.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:867e5a4aa3948ba9d70ce6a76403351e854b1fc3ab59ba38b697d16b37866b93",
+   "file": "libcaja-extension-dev_1.29.2-1menta1_amd64.deb",
+   "package": "libcaja-extension-dev",
+   "sha256": "8ff49cc0a0de2d333b68e846e9c3a87635a8d1e5d0c667049047d46160fa468f",
+   "size": 35624,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-867e5a4aa3948ba9/libcaja-extension-dev_1.29.2-1menta1_amd64.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:867e5a4aa3948ba9d70ce6a76403351e854b1fc3ab59ba38b697d16b37866b93",
+   "file": "libcaja-extension-doc_1.29.2-1menta1_all.deb",
+   "package": "libcaja-extension-doc",
+   "sha256": "a49575418fb22fcb6564534bf31210338ee341ed979c7a7883e58cf022aad0fe",
+   "size": 41224,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-867e5a4aa3948ba9/libcaja-extension-doc_1.29.2-1menta1_all.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:867e5a4aa3948ba9d70ce6a76403351e854b1fc3ab59ba38b697d16b37866b93",
+   "file": "libcaja-extension1_1.29.2-1menta1_amd64.deb",
+   "package": "libcaja-extension1",
+   "sha256": "77f5f2afdf9a086e2e52beaa622d9b94bc61f70b18d31b90f02147a77a96ee90",
+   "size": 32276,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-867e5a4aa3948ba9/libcaja-extension1_1.29.2-1menta1_amd64.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "libgtk-layer-shell-dev_0.10.1-1menta1_amd64.deb",
+   "package": "libgtk-layer-shell-dev",
+   "sha256": "bb71f8352fafa87dbbf39e08a1319086d4e71f9acc6f8a39703ccc323cc5fa0e",
+   "size": 13804,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/libgtk-layer-shell-dev_0.10.1-1menta1_amd64.deb",
+   "version": "0.10.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "libgtk-layer-shell0_0.10.1-1menta1_amd64.deb",
+   "package": "libgtk-layer-shell0",
+   "sha256": "5ad7c884fbfbbe4cb9f55e55034de18df0b5abbea8ec49ce0ef5c466ae3a5046",
+   "size": 59104,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/libgtk-layer-shell0_0.10.1-1menta1_amd64.deb",
+   "version": "0.10.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:5185b46552af7f01ff3d2fd0f6ccd62c46fdfd54efa9219c003849343737d2af",
+   "file": "libmarco-dev_1.29.1-1menta1_amd64.deb",
+   "package": "libmarco-dev",
+   "sha256": "766e0a2390c5e462c390d9b5954bbeaab5cb0017fe42accb6ab03b1ee6ec5b4e",
+   "size": 29328,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/bootstrap-sid/libmarco-dev_1.29.1-1menta1_amd64.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:5185b46552af7f01ff3d2fd0f6ccd62c46fdfd54efa9219c003849343737d2af",
+   "file": "libmarco-private2_1.29.1-1menta1_amd64.deb",
+   "package": "libmarco-private2",
+   "sha256": "d5aad87a4563b910ddc2c9c6d3aeb7c09cac23cb3cba55e9061aca33ca92436d",
+   "size": 288972,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/bootstrap-sid/libmarco-private2_1.29.1-1menta1_amd64.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "libmate-desktop-2-17t64_1.29.3-1menta1_amd64.deb",
+   "package": "libmate-desktop-2-17t64",
+   "sha256": "6508e10c61c8837e3782aff81c1006ce5ec998d4e38dc24a0f80e726043dbb4c",
+   "size": 130480,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/libmate-desktop-2-17t64_1.29.3-1menta1_amd64.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "libmate-desktop-dev_1.29.3-1menta1_amd64.deb",
+   "package": "libmate-desktop-dev",
+   "sha256": "fde7b386da3ce5f1250ee655e578fb6a182298ca19561e333b6e3511a9cbc971",
+   "size": 47632,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/libmate-desktop-dev_1.29.3-1menta1_amd64.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "libmate-desktop-doc_1.29.3-1menta1_all.deb",
+   "package": "libmate-desktop-doc",
+   "sha256": "19bc2c55968dd7436ed89a8a599f1a1c9eb2774b9eea6a3115320ad966b56e5d",
+   "size": 37832,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/libmate-desktop-doc_1.29.3-1menta1_all.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:b1db833dc49902584fb4f0497ea863989666e2ce51a291b8c698e05c6b13ccde",
+   "file": "libmate-panel-applet-4-2_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_amd64.deb",
+   "package": "libmate-panel-applet-4-2",
+   "sha256": "f298e7b2f79a8fb3e1e33d64ae9cd8220623b6c9914a55dc5ccaca86eebd1119",
+   "size": 45432,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b1db833dc4990258/libmate-panel-applet-4-2_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_amd64.deb",
+   "version": "1.29.2+git20261127.t1795763851.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:b1db833dc49902584fb4f0497ea863989666e2ce51a291b8c698e05c6b13ccde",
+   "file": "libmate-panel-applet-dev_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_amd64.deb",
+   "package": "libmate-panel-applet-dev",
+   "sha256": "d4496ddd879ccef53362e2da6dce5ec5e652f408bbc62fed7f07c7c03a27f8cd",
+   "size": 29900,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b1db833dc4990258/libmate-panel-applet-dev_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_amd64.deb",
+   "version": "1.29.2+git20261127.t1795763851.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:b1db833dc49902584fb4f0497ea863989666e2ce51a291b8c698e05c6b13ccde",
+   "file": "libmate-panel-applet-doc_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_all.deb",
+   "package": "libmate-panel-applet-doc",
+   "sha256": "732aad4717d31e0b98a8ee03fcea0afda41fbd054358a8c35a3c554879a832ad",
+   "size": 37596,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b1db833dc4990258/libmate-panel-applet-doc_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_all.deb",
+   "version": "1.29.2+git20261127.t1795763851.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:480f0735ed16daa7f05a5689b930e4417b77e67d65197eb276966bf35147d40f",
+   "file": "libmatedict-dev_1.29.1+git20261127.t1795744120.c045dfb7-1menta1_amd64.deb",
+   "package": "libmatedict-dev",
+   "sha256": "a6ba7abcb1197bd7cf37a4437acbb5c8d40056c0c1ea47b03f781a6fa839119f",
+   "size": 18696,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-480f0735ed16daa7/libmatedict-dev_1.29.1+git20261127.t1795744120.c045dfb7-1menta1_amd64.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:480f0735ed16daa7f05a5689b930e4417b77e67d65197eb276966bf35147d40f",
+   "file": "libmatedict6_1.29.1+git20261127.t1795744120.c045dfb7-1menta1_amd64.deb",
+   "package": "libmatedict6",
+   "sha256": "ef6f2647cc531f118500fbbe1a10bd13be6042fd15ac7603d1d6eabc7ed39d98",
+   "size": 54564,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-480f0735ed16daa7/libmatedict6_1.29.1+git20261127.t1795744120.c045dfb7-1menta1_amd64.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:5185b46552af7f01ff3d2fd0f6ccd62c46fdfd54efa9219c003849343737d2af",
+   "file": "marco_1.29.1-1menta1_amd64.deb",
+   "package": "marco",
+   "sha256": "952521f38ede82403f5bc0344274cdd743652607d82d0c4dedc508f9e831a756",
+   "size": 39332,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/bootstrap-sid/marco_1.29.1-1menta1_amd64.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:5185b46552af7f01ff3d2fd0f6ccd62c46fdfd54efa9219c003849343737d2af",
+   "file": "marco-common_1.29.1-1menta1_all.deb",
+   "package": "marco-common",
+   "sha256": "47ea7e689128e33005cb71f22d85573c332771271002f7299c8f3782a09a8121",
+   "size": 734824,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/bootstrap-sid/marco-common_1.29.1-1menta1_all.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:6d8a5754ef17cc623fe97e15379978b67efbc5003001a0d76126045c4d4639ef",
+   "file": "mate-applets_1.28.1+git20261127.t1795822478.aaa27bcf-1menta1_amd64.deb",
+   "package": "mate-applets",
+   "sha256": "cd499c01eafd7c71cc251571a7b064fc6e5fe7f299cdc2729e5e34396bd3efb7",
+   "size": 206816,
+   "source": "mate-applets",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-6d8a5754ef17cc62/mate-applets_1.28.1+git20261127.t1795822478.aaa27bcf-1menta1_amd64.deb",
+   "version": "1.28.1+git20261127.t1795822478.aaa27bcf-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:6d8a5754ef17cc623fe97e15379978b67efbc5003001a0d76126045c4d4639ef",
+   "file": "mate-applets-common_1.28.1+git20261127.t1795822478.aaa27bcf-1menta1_all.deb",
+   "package": "mate-applets-common",
+   "sha256": "ca7492de5ceeba551bce435443802631419997cb82a2b42988a67a9d0bf1b691",
+   "size": 7564672,
+   "source": "mate-applets",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-6d8a5754ef17cc62/mate-applets-common_1.28.1+git20261127.t1795822478.aaa27bcf-1menta1_all.deb",
+   "version": "1.28.1+git20261127.t1795822478.aaa27bcf-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:bc3954b2e4266fa1838193c63aeace5cb2e064c9a0a370ba951949d8577856ca",
+   "file": "mate-clipboard_2.0.1-1menta1_amd64.deb",
+   "package": "mate-clipboard",
+   "sha256": "abb88dc58ce0d369fbcdd854f5214ae6ed547165bf5614461072de03405f8ee8",
+   "size": 72272,
+   "source": "mate-clipboard",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/bootstrap-sid/mate-clipboard_2.0.1-1menta1_amd64.deb",
+   "version": "2.0.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:c996bafb9f1b8b3e406379c99b70a7f87ae93b647010feec780417360e85f486",
+   "file": "mate-control-center_1.29.1+git20261128.t1795874695.371d0247-1menta1_amd64.deb",
+   "package": "mate-control-center",
+   "sha256": "9bc4ae45210a32380a35e9e5143a8c0e32cc2097780062953ad91872453c9a3e",
+   "size": 400724,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-c996bafb9f1b8b3e/mate-control-center_1.29.1+git20261128.t1795874695.371d0247-1menta1_amd64.deb",
+   "version": "1.29.1+git20261128.t1795874695.371d0247-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:c996bafb9f1b8b3e406379c99b70a7f87ae93b647010feec780417360e85f486",
+   "file": "mate-control-center-common_1.29.1+git20261128.t1795874695.371d0247-1menta1_all.deb",
+   "package": "mate-control-center-common",
+   "sha256": "f24581643e97212f7e353a6a90d76a3f1f8a59a038f9a4aacd16eac067d12c4f",
+   "size": 2175332,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-c996bafb9f1b8b3e/mate-control-center-common_1.29.1+git20261128.t1795874695.371d0247-1menta1_all.deb",
+   "version": "1.29.1+git20261128.t1795874695.371d0247-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "mate-desktop_1.29.3-1menta1_amd64.deb",
+   "package": "mate-desktop",
+   "sha256": "7ec3ee0fddf17966a31a8d0d2b00ebafe1433215dd6993d8072b068ad87dc051",
+   "size": 32156,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/mate-desktop_1.29.3-1menta1_amd64.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "mate-desktop-common_1.29.3-1menta1_all.deb",
+   "package": "mate-desktop-common",
+   "sha256": "6ef2202bf8309bde9414466f18b5f45deb4fe97c50a19c15a3a8805743cb6a0b",
+   "size": 530976,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/mate-desktop-common_1.29.3-1menta1_all.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:9d12c52e7c842e9aea02e5c5e8ddd1fe93a5da2a10dc324db4858cdcea29ccbf",
+   "file": "mate-fprint_1.0.0-1menta1_amd64.deb",
+   "package": "mate-fprint",
+   "sha256": "45c8f52c444fe0c60fec9425548fa2e5442f8fb6c309a12b4342f541be9fa7b3",
+   "size": 23984,
+   "source": "mate-fprint",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-9d12c52e7c842e9a/mate-fprint_1.0.0-1menta1_amd64.deb",
+   "version": "1.0.0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:e4da936d6a4314b4da05723e10c2c5fc1b8fcf46010b970fe1a445e8204ffd0a",
+   "file": "mate-media_1.29.0-1menta2_amd64.deb",
+   "package": "mate-media",
+   "sha256": "e866ac5210f9d4f6c834e20fffa8a908716c239593431c660209a87461b936bb",
+   "size": 102380,
+   "source": "mate-media",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/bootstrap-sid/mate-media_1.29.0-1menta2_amd64.deb",
+   "version": "1.29.0-1menta2"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:e4da936d6a4314b4da05723e10c2c5fc1b8fcf46010b970fe1a445e8204ffd0a",
+   "file": "mate-media-common_1.29.0-1menta2_all.deb",
+   "package": "mate-media-common",
+   "sha256": "44ea1c8bf4966fa9729ea722af311b7301575da3ca382a2fd08cd96978282e1b",
+   "size": 174944,
+   "source": "mate-media",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/bootstrap-sid/mate-media-common_1.29.0-1menta2_all.deb",
+   "version": "1.29.0-1menta2"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:4aeaf5b8317187befd1b5b83ded882b7892b17f8f7ff0689d2cd5910b28f84df",
+   "file": "mate-notification-daemon_1.29.0+git20261127.t1795793903.c1cce59-1menta1_amd64.deb",
+   "package": "mate-notification-daemon",
+   "sha256": "eff9cf3ec2e737704226999cd37156ffdafb5c1b089bd9de738d443bb75597a3",
+   "size": 72792,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-4aeaf5b8317187be/mate-notification-daemon_1.29.0+git20261127.t1795793903.c1cce59-1menta1_amd64.deb",
+   "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:4aeaf5b8317187befd1b5b83ded882b7892b17f8f7ff0689d2cd5910b28f84df",
+   "file": "mate-notification-daemon-common_1.29.0+git20261127.t1795793903.c1cce59-1menta1_all.deb",
+   "package": "mate-notification-daemon-common",
+   "sha256": "e8d2f64370d592bb6a6fdeb6c3695e448c7d9d3dc20b0e52e850ce93479b2e57",
+   "size": 77028,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-4aeaf5b8317187be/mate-notification-daemon-common_1.29.0+git20261127.t1795793903.c1cce59-1menta1_all.deb",
+   "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:b1db833dc49902584fb4f0497ea863989666e2ce51a291b8c698e05c6b13ccde",
+   "file": "mate-panel_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_amd64.deb",
+   "package": "mate-panel",
+   "sha256": "977b9ecc7b2934bd492fbc54bcec63df6b0948b2599a202eb673a971cdca6768",
+   "size": 622808,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b1db833dc4990258/mate-panel_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_amd64.deb",
+   "version": "1.29.2+git20261127.t1795763851.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:b1db833dc49902584fb4f0497ea863989666e2ce51a291b8c698e05c6b13ccde",
+   "file": "mate-panel-common_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_all.deb",
+   "package": "mate-panel-common",
+   "sha256": "4ed3a89ba9873353a1174ae3ad2509717446d74ab1518b9c83ad0e98fdd78485",
+   "size": 1466772,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b1db833dc4990258/mate-panel-common_1.29.2+git20261127.t1795763851.d265d8d0-1menta1_all.deb",
+   "version": "1.29.2+git20261127.t1795763851.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:cbf4818e2a83055701ca4a9c2fc97a0d331e8cc069e88683b71e0c90e3ff21d5",
+   "file": "mate-power-manager_1.29.1-1menta1_amd64.deb",
+   "package": "mate-power-manager",
+   "sha256": "ebe199025a5e1dcbccc9ab02ee6c8b87ee9242ec01e7f49d64e0ae09cb925bf4",
+   "size": 131208,
+   "source": "mate-power-manager",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-cbf4818e2a830557/mate-power-manager_1.29.1-1menta1_amd64.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:cbf4818e2a83055701ca4a9c2fc97a0d331e8cc069e88683b71e0c90e3ff21d5",
+   "file": "mate-power-manager-common_1.29.1-1menta1_all.deb",
+   "package": "mate-power-manager-common",
+   "sha256": "d60be5720df8a7c54464b32a0d32e4aeef13c91acf26bb70f14a29b5c447f43d",
+   "size": 6064796,
+   "source": "mate-power-manager",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-cbf4818e2a830557/mate-power-manager-common_1.29.1-1menta1_all.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2f0cfbbc8eb8abb67f292f262e043d8522716563cdbec49b51d24f916ffb6c92",
+   "file": "mate-redshift_1.0.0-1menta1_amd64.deb",
+   "package": "mate-redshift",
+   "sha256": "c811bef0e24826e013bd5ee06a8b4920426741e33ce8252db8dbbb56a66521bd",
+   "size": 47804,
+   "source": "mate-redshift",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2f0cfbbc8eb8abb6/mate-redshift_1.0.0-1menta1_amd64.deb",
+   "version": "1.0.0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:295f8f78b7166809326a76e84bf36169e2702f1edd34106328d919c9a8598fa0",
+   "file": "mate-settings-daemon_1.29.2-1menta1_amd64.deb",
+   "package": "mate-settings-daemon",
+   "sha256": "4333e9adbc3d2dcfbfe9d927a563a203cfcbb699643b2cd3793eb882eb4e6556",
+   "size": 299108,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-295f8f78b7166809/mate-settings-daemon_1.29.2-1menta1_amd64.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:295f8f78b7166809326a76e84bf36169e2702f1edd34106328d919c9a8598fa0",
+   "file": "mate-settings-daemon-common_1.29.2-1menta1_all.deb",
+   "package": "mate-settings-daemon-common",
+   "sha256": "7255716d9776a4782aab9af590bc29e89153a58305ffce190abcfd247f58298f",
+   "size": 476052,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-295f8f78b7166809/mate-settings-daemon-common_1.29.2-1menta1_all.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:295f8f78b7166809326a76e84bf36169e2702f1edd34106328d919c9a8598fa0",
+   "file": "mate-settings-daemon-dev_1.29.2-1menta1_amd64.deb",
+   "package": "mate-settings-daemon-dev",
+   "sha256": "fad0bb79ae16507c8a44585452f9016bd1dadcb2f487a9236e3e94377001a027",
+   "size": 78588,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-295f8f78b7166809/mate-settings-daemon-dev_1.29.2-1menta1_amd64.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:480f0735ed16daa7f05a5689b930e4417b77e67d65197eb276966bf35147d40f",
+   "file": "mate-utils_1.29.1+git20261127.t1795744120.c045dfb7-1menta1_amd64.deb",
+   "package": "mate-utils",
+   "sha256": "d8cf00f7607a5fb5469c2d619ca52656c509128585fcf1853e7e1d67c285b538",
+   "size": 239384,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-480f0735ed16daa7/mate-utils_1.29.1+git20261127.t1795744120.c045dfb7-1menta1_amd64.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:480f0735ed16daa7f05a5689b930e4417b77e67d65197eb276966bf35147d40f",
+   "file": "mate-utils-common_1.29.1+git20261127.t1795744120.c045dfb7-1menta1_all.deb",
+   "package": "mate-utils-common",
+   "sha256": "cf74ba3902ad36656ad9fc30305c33e897c1712a35ab9e127cf02ba9de2d3aa1",
+   "size": 6627208,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-480f0735ed16daa7/mate-utils-common_1.29.1+git20261127.t1795744120.c045dfb7-1menta1_all.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "file": "mate-wayland-protocols_1.29.3-1menta1_all.deb",
+   "package": "mate-wayland-protocols",
+   "sha256": "1909818b524d41a71557ee880ad2859c4d240a364c706c86b23e197b2981e83d",
+   "size": 17468,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2c47da0028060d7c/mate-wayland-protocols_1.29.3-1menta1_all.deb",
+   "version": "1.29.3-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:5bc91f166da7cc8566bf9f1e4a45b1ed097289129de4ea2d4d2a4d5ab6c7dc40",
+   "file": "plymouth-theme-orbit-plane_0+git20261118.70a9da4-1menta1_all.deb",
+   "package": "plymouth-theme-orbit-plane",
+   "sha256": "486cb40798c3709548f0c4807417620efebc1c26af44889a24aa5beb6b8e12c9",
+   "size": 5093564,
+   "source": "menta-plymouth",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/bootstrap-sid/plymouth-theme-orbit-plane_0+git20261118.70a9da4-1menta1_all.deb",
+   "version": "0+git20261118.70a9da4-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:8499e219a14a2b46858594869e32b49d58d39c961345fc3f662829b81c3a0dc2",
+   "file": "polo_1.1.0-1menta1_amd64.deb",
+   "package": "polo",
+   "sha256": "5c91e24578b0c757ebc90de552195c4c12acdd335f06fd5de8ac68afd2b55a91",
+   "size": 1223312,
+   "source": "polo",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-8499e219a14a2b46/polo_1.1.0-1menta1_amd64.deb",
+   "version": "1.1.0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:301c17f75a86cff78644a4f5c47f6e6e734b3055bcc3801fd3b5a85918eabe3b",
+   "file": "polo-tweaks_1.1.0-1menta1_amd64.deb",
+   "package": "polo-tweaks",
+   "sha256": "c41bd704927f711b73d9031132c65971ad5b4c58709a48630987c0febc11764f",
+   "size": 105496,
+   "source": "polo-tweaks",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-301c17f75a86cff7/polo-tweaks_1.1.0-1menta1_amd64.deb",
+   "version": "1.1.0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:3edf297a317fdc5e70e3ea410cb15116069872ab1e5bb5ca910d3c87d18293a4",
+   "file": "rojo_0.1.0+git20261022.30cc46f-1menta1_amd64.deb",
+   "package": "rojo",
+   "sha256": "8570d09f0203c6db4b16903537ea5602bcde423718d2b2459f8e3c6721fe3e2b",
+   "size": 70224,
+   "source": "rojo",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/bootstrap-sid/rojo_0.1.0+git20261022.30cc46f-1menta1_amd64.deb",
+   "version": "0.1.0+git20261022.30cc46f-1menta1"
+  }
+ ],
+ "previous": "s-38c24b103eb4ab19",
+ "schema_version": 1,
+ "snapshot_id": "s-05b00f3bd2b45f7c",
+ "sources": {
+  "caja": {
+   "build_id": "sha256:867e5a4aa3948ba9d70ce6a76403351e854b1fc3ab59ba38b697d16b37866b93",
+   "version": "1.29.2-1menta1"
+  },
+  "gtk-layer-shell": {
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "version": "0.10.1-1menta1"
+  },
+  "marco": {
+   "build_id": "sha256:5185b46552af7f01ff3d2fd0f6ccd62c46fdfd54efa9219c003849343737d2af",
+   "version": "1.29.1-1menta1"
+  },
+  "mate-applets": {
+   "build_id": "sha256:6d8a5754ef17cc623fe97e15379978b67efbc5003001a0d76126045c4d4639ef",
+   "version": "1.28.1+git20261127.t1795822478.aaa27bcf-1menta1"
+  },
+  "mate-clipboard": {
+   "build_id": "sha256:bc3954b2e4266fa1838193c63aeace5cb2e064c9a0a370ba951949d8577856ca",
+   "version": "2.0.1-1menta1"
+  },
+  "mate-control-center": {
+   "build_id": "sha256:c996bafb9f1b8b3e406379c99b70a7f87ae93b647010feec780417360e85f486",
+   "version": "1.29.1+git20261128.t1795874695.371d0247-1menta1"
+  },
+  "mate-desktop": {
+   "build_id": "sha256:2c47da0028060d7c088620ecdce93b0944ba0987ec92f50bc8ab97a42c853661",
+   "version": "1.29.3-1menta1"
+  },
+  "mate-fprint": {
+   "build_id": "sha256:9d12c52e7c842e9aea02e5c5e8ddd1fe93a5da2a10dc324db4858cdcea29ccbf",
+   "version": "1.0.0-1menta1"
+  },
+  "mate-media": {
+   "build_id": "sha256:e4da936d6a4314b4da05723e10c2c5fc1b8fcf46010b970fe1a445e8204ffd0a",
+   "version": "1.29.0-1menta2"
+  },
+  "mate-notification-daemon": {
+   "build_id": "sha256:4aeaf5b8317187befd1b5b83ded882b7892b17f8f7ff0689d2cd5910b28f84df",
+   "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1"
+  },
+  "mate-panel": {
+   "build_id": "sha256:b1db833dc49902584fb4f0497ea863989666e2ce51a291b8c698e05c6b13ccde",
+   "version": "1.29.2+git20261127.t1795763851.d265d8d0-1menta1"
+  },
+  "mate-power-manager": {
+   "build_id": "sha256:cbf4818e2a83055701ca4a9c2fc97a0d331e8cc069e88683b71e0c90e3ff21d5",
+   "version": "1.29.1-1menta1"
+  },
+  "mate-redshift": {
+   "build_id": "sha256:2f0cfbbc8eb8abb67f292f262e043d8522716563cdbec49b51d24f916ffb6c92",
+   "version": "1.0.0-1menta1"
+  },
+  "mate-settings-daemon": {
+   "build_id": "sha256:295f8f78b7166809326a76e84bf36169e2702f1edd34106328d919c9a8598fa0",
+   "version": "1.29.2-1menta1"
+  },
+  "mate-utils": {
+   "build_id": "sha256:480f0735ed16daa7f05a5689b930e4417b77e67d65197eb276966bf35147d40f",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1"
+  },
+  "menta-plymouth": {
+   "build_id": "sha256:5bc91f166da7cc8566bf9f1e4a45b1ed097289129de4ea2d4d2a4d5ab6c7dc40",
+   "version": "0+git20261118.70a9da4-1menta1"
+  },
+  "polo": {
+   "build_id": "sha256:8499e219a14a2b46858594869e32b49d58d39c961345fc3f662829b81c3a0dc2",
+   "version": "1.1.0-1menta1"
+  },
+  "polo-tweaks": {
+   "build_id": "sha256:301c17f75a86cff78644a4f5c47f6e6e734b3055bcc3801fd3b5a85918eabe3b",
+   "version": "1.1.0-1menta1"
+  },
+  "rojo": {
+   "build_id": "sha256:3edf297a317fdc5e70e3ea410cb15116069872ab1e5bb5ca910d3c87d18293a4",
+   "version": "0.1.0+git20261022.30cc46f-1menta1"
+  }
+ },
+ "validation": [
+  {
+   "rule": "REPO-002",
+   "status": "PASS",
+   "summary": "52 distinct package identities"
+  },
+  {
+   "rule": "REPO-003",
+   "status": "PASS",
+   "summary": "no undeclared file sharing across 23093 paths"
+  },
+  {
+   "rule": "REPO-001",
+   "status": "PASS",
+   "summary": "all 52 binary packages of the set are installable together on sid"
+  }
+ ]
+}

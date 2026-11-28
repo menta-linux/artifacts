@@ -1,0 +1,62 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "7482ff7a0084902a5a2fb821918131ba51b561b6d4e49490f5fdae796275ac52",
+ "build_environment": "sid",
+ "build_id": "sha256:9d12c52e7c842e9aea02e5c5e8ddd1fe93a5da2a10dc324db4858cdcea29ccbf",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "2 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 1 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 443 build dependencies come from permitted suites ['unstable']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 443 build dependencies (9 direct, 434 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "NOT_APPLICABLE",
+   "summary": "packaging declares no package-local dependency restrictions"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 2 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:9d12c52e7c842e9aea02e5c5e8ddd1fe93a5da2a10dc324db4858cdcea29ccbf",
+   "file": "mate-fprint_1.0.0-1menta1_amd64.deb",
+   "package": "mate-fprint",
+   "sha256": "45c8f52c444fe0c60fec9425548fa2e5442f8fb6c309a12b4342f541be9fa7b3",
+   "size": 23984,
+   "source": "mate-fprint",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-9d12c52e7c842e9a/mate-fprint_1.0.0-1menta1_amd64.deb",
+   "version": "1.0.0-1menta1"
+  }
+ ],
+ "packaging_commit": "629ff2b4f23cc6dc871cccad5062e306c9161c42",
+ "schema_version": 1,
+ "source_package": "mate-fprint",
+ "source_sha256": "355cf0f624a8f8e414f9ba98e51d3bb49977e88f402cd50026eee9ed404d17d7",
+ "target": "sid",
+ "upstream_version": "1.0.0",
+ "version": "1.0.0-1menta1"
+}

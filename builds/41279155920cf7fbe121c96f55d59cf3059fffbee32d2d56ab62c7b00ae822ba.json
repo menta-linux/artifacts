@@ -1,0 +1,75 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "c8e837437524e5cf7ad981185c2a76d5680f474b4717ac079ea1d5b4e98cf8e4",
+ "build_environment": "sid",
+ "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "gir1.2-gtklayershell-0.1_0.10.1-1menta1_amd64.deb",
+   "package": "gir1.2-gtklayershell-0.1",
+   "sha256": "da1af0746da59aaecb7bf50699b1981fd1dbc7dc6794b4c04b4dd3c4b412f0a5",
+   "size": 8564,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/gir1.2-gtklayershell-0.1_0.10.1-1menta1_amd64.deb",
+   "version": "0.10.1-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "gtk-layer-shell-doc_0.10.1-1menta1_all.deb",
+   "package": "gtk-layer-shell-doc",
+   "sha256": "55a98520cdf94fe1459648c658598041644684fc448fa7aaf69bb9e520ff62e6",
+   "size": 20144,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/gtk-layer-shell-doc_0.10.1-1menta1_all.deb",
+   "version": "0.10.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "gtk-layer-shell-examples_0.10.1-1menta1_amd64.deb",
+   "package": "gtk-layer-shell-examples",
+   "sha256": "f9af7a40b6bbe4c48fd0e7ebb80a2faff89041e0380e290115ac6cbc19562731",
+   "size": 24604,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/gtk-layer-shell-examples_0.10.1-1menta1_amd64.deb",
+   "version": "0.10.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "libgtk-layer-shell-dev_0.10.1-1menta1_amd64.deb",
+   "package": "libgtk-layer-shell-dev",
+   "sha256": "bb71f8352fafa87dbbf39e08a1319086d4e71f9acc6f8a39703ccc323cc5fa0e",
+   "size": 13804,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/libgtk-layer-shell-dev_0.10.1-1menta1_amd64.deb",
+   "version": "0.10.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:41279155920cf7fbe121c96f55d59cf3059fffbee32d2d56ab62c7b00ae822ba",
+   "file": "libgtk-layer-shell0_0.10.1-1menta1_amd64.deb",
+   "package": "libgtk-layer-shell0",
+   "sha256": "5ad7c884fbfbbe4cb9f55e55034de18df0b5abbea8ec49ce0ef5c466ae3a5046",
+   "size": 59104,
+   "source": "gtk-layer-shell",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-41279155920cf7fb/libgtk-layer-shell0_0.10.1-1menta1_amd64.deb",
+   "version": "0.10.1-1menta1"
+  }
+ ],
+ "packaging_commit": "9b5fb95aca269833ffa5d902748abc55dffb4da0",
+ "schema_version": 1,
+ "source_package": "gtk-layer-shell",
+ "source_sha256": "88c3a3e0a5300532f3d368d5df64838a87f1fb85273f22d41df0a6b8d0ec59c6",
+ "target": "sid",
+ "upstream_version": "0.10.1",
+ "version": "0.10.1-1menta1"
+}
