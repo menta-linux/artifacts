@@ -1,0 +1,53 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "86b079e9544168aeef3484583fa5d9e590d2a4b6f47a95dc3f99bc06f71ebd41",
+ "build_environment": "sid",
+ "build_id": "sha256:295f8f78b7166809326a76e84bf36169e2702f1edd34106328d919c9a8598fa0",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:295f8f78b7166809326a76e84bf36169e2702f1edd34106328d919c9a8598fa0",
+   "file": "mate-settings-daemon-common_1.29.2-1menta1_all.deb",
+   "package": "mate-settings-daemon-common",
+   "sha256": "7255716d9776a4782aab9af590bc29e89153a58305ffce190abcfd247f58298f",
+   "size": 476052,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-295f8f78b7166809/mate-settings-daemon-common_1.29.2-1menta1_all.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:295f8f78b7166809326a76e84bf36169e2702f1edd34106328d919c9a8598fa0",
+   "file": "mate-settings-daemon-dev_1.29.2-1menta1_amd64.deb",
+   "package": "mate-settings-daemon-dev",
+   "sha256": "fad0bb79ae16507c8a44585452f9016bd1dadcb2f487a9236e3e94377001a027",
+   "size": 78588,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-295f8f78b7166809/mate-settings-daemon-dev_1.29.2-1menta1_amd64.deb",
+   "version": "1.29.2-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:295f8f78b7166809326a76e84bf36169e2702f1edd34106328d919c9a8598fa0",
+   "file": "mate-settings-daemon_1.29.2-1menta1_amd64.deb",
+   "package": "mate-settings-daemon",
+   "sha256": "4333e9adbc3d2dcfbfe9d927a563a203cfcbb699643b2cd3793eb882eb4e6556",
+   "size": 299108,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-295f8f78b7166809/mate-settings-daemon_1.29.2-1menta1_amd64.deb",
+   "version": "1.29.2-1menta1"
+  }
+ ],
+ "packaging_commit": "9eb8e766dfa2bfaa26e29967c85d7339fe3e09bb",
+ "schema_version": 1,
+ "source_package": "mate-settings-daemon",
+ "source_sha256": "854d88b27b74e2f349843da38c0e129d4fb297b754d6475b3edf53e4fddff271",
+ "target": "sid",
+ "upstream_version": "1.29.2",
+ "version": "1.29.2-1menta1"
+}

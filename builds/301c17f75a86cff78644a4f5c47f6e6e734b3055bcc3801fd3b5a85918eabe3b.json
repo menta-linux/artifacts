@@ -1,0 +1,31 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "dccbef2a665458d3cba639918e39f9bfeae6ac20e46031cc2bf066b5fd3e3c69",
+ "build_environment": "sid",
+ "build_id": "sha256:301c17f75a86cff78644a4f5c47f6e6e734b3055bcc3801fd3b5a85918eabe3b",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:301c17f75a86cff78644a4f5c47f6e6e734b3055bcc3801fd3b5a85918eabe3b",
+   "file": "polo-tweaks_1.1.0-1menta1_amd64.deb",
+   "package": "polo-tweaks",
+   "sha256": "c41bd704927f711b73d9031132c65971ad5b4c58709a48630987c0febc11764f",
+   "size": 105496,
+   "source": "polo-tweaks",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-301c17f75a86cff7/polo-tweaks_1.1.0-1menta1_amd64.deb",
+   "version": "1.1.0-1menta1"
+  }
+ ],
+ "packaging_commit": "69a83d728184dc0c868fa7748c79f6be7483702b",
+ "schema_version": 1,
+ "source_package": "polo-tweaks",
+ "source_sha256": "6e0815e4c639bfec569f4ea0954f2c57b69cae60e3784f1c69b9aa2ef5e97d07",
+ "target": "sid",
+ "upstream_version": "1.1.0",
+ "version": "1.1.0-1menta1"
+}

@@ -1,0 +1,31 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "f321160abd646f52d0e5e4ce6520dc8288f443e676c29c3d38f2a2ed17ccee7f",
+ "build_environment": "sid",
+ "build_id": "sha256:2f0cfbbc8eb8abb67f292f262e043d8522716563cdbec49b51d24f916ffb6c92",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2f0cfbbc8eb8abb67f292f262e043d8522716563cdbec49b51d24f916ffb6c92",
+   "file": "mate-redshift_1.0.0-1menta1_amd64.deb",
+   "package": "mate-redshift",
+   "sha256": "c811bef0e24826e013bd5ee06a8b4920426741e33ce8252db8dbbb56a66521bd",
+   "size": 47804,
+   "source": "mate-redshift",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2f0cfbbc8eb8abb6/mate-redshift_1.0.0-1menta1_amd64.deb",
+   "version": "1.0.0-1menta1"
+  }
+ ],
+ "packaging_commit": "bfe4648c1627e5c2bf25fd7179da78aa03104c01",
+ "schema_version": 1,
+ "source_package": "mate-redshift",
+ "source_sha256": "fd899bc7873ff68dcf7df7b466dcc468c0c4e8ec2a6290aff7a1ae9980d466f5",
+ "target": "sid",
+ "upstream_version": "1.0.0",
+ "version": "1.0.0-1menta1"
+}

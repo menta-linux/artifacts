@@ -1,0 +1,86 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "1c604fec461dbf7c6888d48a3d72851b0b2765e2fab9a9b51d390ebd368ba69e",
+ "build_environment": "sid",
+ "build_id": "sha256:165613f72f0b8fc6d7c2facf98844ea5230496cd632788f228bd88e993744dcd",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:165613f72f0b8fc6d7c2facf98844ea5230496cd632788f228bd88e993744dcd",
+   "file": "gir1.2-matepanelapplet-4.0_1.29.2+git20261127.d265d8d0-1menta1_amd64.deb",
+   "package": "gir1.2-matepanelapplet-4.0",
+   "sha256": "218635a5099d9874e651a01c73509786f848826405a086d5e83b5d5f73e47f9e",
+   "size": 25552,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-165613f72f0b8fc6/gir1.2-matepanelapplet-4.0_1.29.2+git20261127.d265d8d0-1menta1_amd64.deb",
+   "version": "1.29.2+git20261127.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:165613f72f0b8fc6d7c2facf98844ea5230496cd632788f228bd88e993744dcd",
+   "file": "libmate-panel-applet-4-2_1.29.2+git20261127.d265d8d0-1menta1_amd64.deb",
+   "package": "libmate-panel-applet-4-2",
+   "sha256": "fa182de7a3a9c34eb5c6811cbb164ef49fd92728911bf16f3602ed666368a819",
+   "size": 45428,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-165613f72f0b8fc6/libmate-panel-applet-4-2_1.29.2+git20261127.d265d8d0-1menta1_amd64.deb",
+   "version": "1.29.2+git20261127.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:165613f72f0b8fc6d7c2facf98844ea5230496cd632788f228bd88e993744dcd",
+   "file": "libmate-panel-applet-dev_1.29.2+git20261127.d265d8d0-1menta1_amd64.deb",
+   "package": "libmate-panel-applet-dev",
+   "sha256": "c0fed15eb20ceaea1a670eb93141e70f6ebc880e43e305b4ccf93f6e3592aa40",
+   "size": 29876,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-165613f72f0b8fc6/libmate-panel-applet-dev_1.29.2+git20261127.d265d8d0-1menta1_amd64.deb",
+   "version": "1.29.2+git20261127.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:165613f72f0b8fc6d7c2facf98844ea5230496cd632788f228bd88e993744dcd",
+   "file": "libmate-panel-applet-doc_1.29.2+git20261127.d265d8d0-1menta1_all.deb",
+   "package": "libmate-panel-applet-doc",
+   "sha256": "6855be5d9c9b86cff94d61a04afb0ba032d36e9ce48ef41632fb676ec9e1e5cf",
+   "size": 37568,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-165613f72f0b8fc6/libmate-panel-applet-doc_1.29.2+git20261127.d265d8d0-1menta1_all.deb",
+   "version": "1.29.2+git20261127.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:165613f72f0b8fc6d7c2facf98844ea5230496cd632788f228bd88e993744dcd",
+   "file": "mate-panel-common_1.29.2+git20261127.d265d8d0-1menta1_all.deb",
+   "package": "mate-panel-common",
+   "sha256": "c95924351b17a462f8213c14610410c55d1a998cfe107d5bb0ae94918d1595e9",
+   "size": 1467496,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-165613f72f0b8fc6/mate-panel-common_1.29.2+git20261127.d265d8d0-1menta1_all.deb",
+   "version": "1.29.2+git20261127.d265d8d0-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:165613f72f0b8fc6d7c2facf98844ea5230496cd632788f228bd88e993744dcd",
+   "file": "mate-panel_1.29.2+git20261127.d265d8d0-1menta1_amd64.deb",
+   "package": "mate-panel",
+   "sha256": "f79dd18cecc04b9989fb0c4fecc9a7fc0fa45635a708b5c7a60f4b3e20508599",
+   "size": 622800,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-165613f72f0b8fc6/mate-panel_1.29.2+git20261127.d265d8d0-1menta1_amd64.deb",
+   "version": "1.29.2+git20261127.d265d8d0-1menta1"
+  }
+ ],
+ "packaging_commit": "7f996e5265daa9b84f238bae748aa974895b956b",
+ "schema_version": 1,
+ "source_package": "mate-panel",
+ "source_sha256": "00e2e4653696ab9e42335eec39e442c3a9224fd1fe6daeb5f038024ae47a00ee",
+ "target": "sid",
+ "upstream_version": "1.29.2+git20261127.d265d8d0",
+ "version": "1.29.2+git20261127.d265d8d0-1menta1"
+}
