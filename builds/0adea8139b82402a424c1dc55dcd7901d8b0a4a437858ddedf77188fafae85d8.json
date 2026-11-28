@@ -17,7 +17,7 @@
    "sha256": "71e613b7e01d9e84a629ccbc18b8b40fcc7c9b001b91dda894642ec72e5dc497",
    "size": 476996,
    "source": "mate-settings-daemon",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0adea8139b82402a/mate-settings-daemon-common_1.29.2-1menta1~deb13_all.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0adea8139b82402a/mate-settings-daemon-common_1.29.2-1menta1.deb13_all.deb",
    "version": "1.29.2-1menta1~deb13"
   },
   {
@@ -28,7 +28,7 @@
    "sha256": "a6d8a7b3a8419a7be330eec174c4390e28eae32dff2d9aff7079cd4303bc5cf2",
    "size": 79420,
    "source": "mate-settings-daemon",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0adea8139b82402a/mate-settings-daemon-dev_1.29.2-1menta1~deb13_amd64.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0adea8139b82402a/mate-settings-daemon-dev_1.29.2-1menta1.deb13_amd64.deb",
    "version": "1.29.2-1menta1~deb13"
   },
   {
@@ -39,7 +39,7 @@
    "sha256": "bc813264033b477f8c3544c366c5a97f1a73aff59cce55b70c9eb1eac38693f4",
    "size": 290160,
    "source": "mate-settings-daemon",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0adea8139b82402a/mate-settings-daemon_1.29.2-1menta1~deb13_amd64.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0adea8139b82402a/mate-settings-daemon_1.29.2-1menta1.deb13_amd64.deb",
    "version": "1.29.2-1menta1~deb13"
   }
  ],

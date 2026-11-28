@@ -17,7 +17,7 @@
    "sha256": "c0d6f533e4ad69bbd935ef624e64d34fe7fad930b87f821b869ad402259b0925",
    "size": 1141548,
    "source": "polo",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-83a8086bcbf859de/polo_1.1.0-1menta1~deb13+bpo_amd64.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-83a8086bcbf859de/polo_1.1.0-1menta1.deb13+bpo_amd64.deb",
    "version": "1.1.0-1menta1~deb13+bpo"
   }
  ],

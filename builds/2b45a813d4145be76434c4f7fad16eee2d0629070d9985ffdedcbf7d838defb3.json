@@ -17,7 +17,7 @@
    "sha256": "574bafc5b95895f275b50716400fb9d27fb87e15393ab6e1c5d4d6bb697d18e9",
    "size": 2375988,
    "source": "caja",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/caja-common_1.29.2-1menta1~deb13_all.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/caja-common_1.29.2-1menta1.deb13_all.deb",
    "version": "1.29.2-1menta1~deb13"
   },
   {
@@ -28,7 +28,7 @@
    "sha256": "ca9fc0999e2c8bc55943bc6717b71c3e697d3aba4892af031f80fb22c3168268",
    "size": 861800,
    "source": "caja",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/caja_1.29.2-1menta1~deb13_amd64.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/caja_1.29.2-1menta1.deb13_amd64.deb",
    "version": "1.29.2-1menta1~deb13"
   },
   {
@@ -39,7 +39,7 @@
    "sha256": "74f233073fd4a5fdefd29684fa933d7e7ce37bb6c9f680c6c6d42b029cf5907c",
    "size": 24592,
    "source": "caja",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/gir1.2-caja-2.0_1.29.2-1menta1~deb13_amd64.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/gir1.2-caja-2.0_1.29.2-1menta1.deb13_amd64.deb",
    "version": "1.29.2-1menta1~deb13"
   },
   {
@@ -50,7 +50,7 @@
    "sha256": "f8e3537a42ecc6e85a000dea61e8bd9e2bec166e9daa7413e0df55caa905a6cc",
    "size": 36440,
    "source": "caja",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/libcaja-extension-dev_1.29.2-1menta1~deb13_amd64.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/libcaja-extension-dev_1.29.2-1menta1.deb13_amd64.deb",
    "version": "1.29.2-1menta1~deb13"
   },
   {
@@ -61,7 +61,7 @@
    "sha256": "09b227cc6d6f8148aa79d89382155358bd6acf1229cc6269fad1bdfee10e861e",
    "size": 42052,
    "source": "caja",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/libcaja-extension-doc_1.29.2-1menta1~deb13_all.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/libcaja-extension-doc_1.29.2-1menta1.deb13_all.deb",
    "version": "1.29.2-1menta1~deb13"
   },
   {
@@ -72,7 +72,7 @@
    "sha256": "a3a50a15761a9e85420c71781394be640fff4a2f36c851aad0540af975ab38c3",
    "size": 32812,
    "source": "caja",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/libcaja-extension1_1.29.2-1menta1~deb13_amd64.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2b45a813d4145be7/libcaja-extension1_1.29.2-1menta1.deb13_amd64.deb",
    "version": "1.29.2-1menta1~deb13"
   }
  ],

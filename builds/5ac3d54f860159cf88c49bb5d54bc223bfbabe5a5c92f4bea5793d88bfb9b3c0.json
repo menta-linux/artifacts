@@ -17,7 +17,7 @@
    "sha256": "a3947741725e80677e886993246a4b62bc285e1ebdc6df24de62d69df51b36d0",
    "size": 45560,
    "source": "mate-redshift",
-   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-5ac3d54f860159cf/mate-redshift_1.0.0-1menta1~deb13_amd64.deb",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-5ac3d54f860159cf/mate-redshift_1.0.0-1menta1.deb13_amd64.deb",
    "version": "1.0.0-1menta1~deb13"
   }
  ],
