@@ -1,0 +1,73 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "631800f28dfa0a7d368e58a8388cad84bb25e8710918143714ee8ed502f0d3c1",
+ "build_environment": "sid",
+ "build_id": "sha256:900d9a0f7801822d58aa137958d2b61ef72a260314fd7a424bb0433486221a04",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "3 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 2 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 463 build dependencies come from permitted suites ['unstable']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 463 build dependencies (13 direct, 450 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 3 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:900d9a0f7801822d58aa137958d2b61ef72a260314fd7a424bb0433486221a04",
+   "file": "mate-media-common_1.29.0-1menta2_all.deb",
+   "package": "mate-media-common",
+   "sha256": "44ea1c8bf4966fa9729ea722af311b7301575da3ca382a2fd08cd96978282e1b",
+   "size": 174944,
+   "source": "mate-media",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-900d9a0f7801822d/mate-media-common_1.29.0-1menta2_all.deb",
+   "version": "1.29.0-1menta2"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:900d9a0f7801822d58aa137958d2b61ef72a260314fd7a424bb0433486221a04",
+   "file": "mate-media_1.29.0-1menta2_amd64.deb",
+   "package": "mate-media",
+   "sha256": "e866ac5210f9d4f6c834e20fffa8a908716c239593431c660209a87461b936bb",
+   "size": 102380,
+   "source": "mate-media",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-900d9a0f7801822d/mate-media_1.29.0-1menta2_amd64.deb",
+   "version": "1.29.0-1menta2"
+  }
+ ],
+ "packaging_commit": "4fee5e8f88ffcd79ecae5f9bcf69cd194e22301e",
+ "schema_version": 1,
+ "source_package": "mate-media",
+ "source_sha256": "adeeac098b07c708736edd023617339f3019f02bb7a60c52cb68164a64d6e4b7",
+ "target": "sid",
+ "upstream_version": "1.29.0",
+ "version": "1.29.0-1menta2"
+}
