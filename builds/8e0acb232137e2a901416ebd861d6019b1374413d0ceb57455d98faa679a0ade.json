@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "73741d138e982dcf438456cfb9bcbf2569d3b775efee2a1373ac2db758cbc6b2",
+ "build_environment": "trixie-backports",
+ "build_id": "sha256:8e0acb232137e2a901416ebd861d6019b1374413d0ceb57455d98faa679a0ade",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:8e0acb232137e2a901416ebd861d6019b1374413d0ceb57455d98faa679a0ade",
+   "file": "mate-control-center-common_1.29.1+git20261128.t1795894562.e421f257-1menta1~deb13+bpo_all.deb",
+   "package": "mate-control-center-common",
+   "sha256": "d40779eaee858ed8ec6aa1d7faf10e3b4f58065f42cd8c0073265564635cf335",
+   "size": 2174284,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-8e0acb232137e2a9/mate-control-center-common_1.29.1+git20261128.t1795894562.e421f257-1menta1.deb13+bpo_all.deb",
+   "version": "1.29.1+git20261128.t1795894562.e421f257-1menta1~deb13+bpo"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:8e0acb232137e2a901416ebd861d6019b1374413d0ceb57455d98faa679a0ade",
+   "file": "mate-control-center_1.29.1+git20261128.t1795894562.e421f257-1menta1~deb13+bpo_amd64.deb",
+   "package": "mate-control-center",
+   "sha256": "17bf19783ddf740de90e915828512e730a1b79cd0153936c3dba7c0062a24e5e",
+   "size": 388560,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-8e0acb232137e2a9/mate-control-center_1.29.1+git20261128.t1795894562.e421f257-1menta1.deb13+bpo_amd64.deb",
+   "version": "1.29.1+git20261128.t1795894562.e421f257-1menta1~deb13+bpo"
+  }
+ ],
+ "packaging_commit": "88b7e4d2e29c7cc7cd0954f4de9f29278039de89",
+ "schema_version": 1,
+ "source_package": "mate-control-center",
+ "source_sha256": "bed0ea76b08476b62c863bff4b87926c278d6239e2fd4a08e0eb676d6f62f268",
+ "target": "trixie",
+ "upstream_version": "1.29.1+git20261128.t1795894562.e421f257",
+ "version": "1.29.1+git20261128.t1795894562.e421f257-1menta1~deb13+bpo"
+}

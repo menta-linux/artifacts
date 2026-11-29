@@ -6,13 +6,13 @@
   },
   "staging": {
    "base": "trixie",
-   "snapshot": "s-449d9647ba58d3dd"
+   "snapshot": "s-23b09082eb79047a"
   },
   "unstable": {
    "base": "sid",
-   "snapshot": "s-3e01055601dd1e00"
+   "snapshot": "s-5925e251d4b5d444"
   }
  },
- "generation": 81,
+ "generation": 83,
  "schema_version": 1
 }
