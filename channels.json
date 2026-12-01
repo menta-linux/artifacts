@@ -2,7 +2,7 @@
  "channels": {
   "stable": {
    "base": "trixie",
-   "snapshot": "s-ab784e2440c7068b"
+   "snapshot": "s-c0384b339feb5abb"
   },
   "staging": {
    "base": "trixie",
@@ -13,6 +13,6 @@
    "snapshot": "s-32b1d38a1d56fceb"
   }
  },
- "generation": 85,
+ "generation": 86,
  "schema_version": 1
 }
