@@ -1,0 +1,72 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "65cb85d9e3b7188c782d962ec23d9df782a0dbf076934039ab8ac8028775f360",
+ "build_environment": "trixie-backports",
+ "build_id": "sha256:4203a3c5e580c473e35751cdb2ba110c797f2886cfecf41b5cf19757871b94d1",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "2 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 1 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 563 build dependencies come from permitted suites ['trixie', 'trixie-backports']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 563 build dependencies (53 direct, 510 transitive)"
+  },
+  {
+   "rule": "DEP-002",
+   "status": "PASS",
+   "summary": "none of the 1 backported packages replaces a core Stable component"
+  },
+  {
+   "rule": "DEP-003",
+   "status": "PASS",
+   "summary": "backports selection is minimal and unambiguous (1 package(s))"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "NOT_APPLICABLE",
+   "summary": "packaging declares no package-local dependency restrictions"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 2 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:4203a3c5e580c473e35751cdb2ba110c797f2886cfecf41b5cf19757871b94d1",
+   "file": "polo_1.2.0-1menta1~deb13+bpo_amd64.deb",
+   "package": "polo",
+   "sha256": "2650ec6d7511bcf593ba5157b8427b7afacba5304c4a3183ebe03cb602da2839",
+   "size": 1161260,
+   "source": "polo",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-4203a3c5e580c473/polo_1.2.0-1menta1.deb13+bpo_amd64.deb",
+   "version": "1.2.0-1menta1~deb13+bpo"
+  }
+ ],
+ "packaging_commit": "d0ddbfc246a5fd62b801f5c30eae7980976335fd",
+ "schema_version": 1,
+ "source_package": "polo",
+ "source_sha256": "f3bcff572361cc6d90f7f0b695fa19d063c45d746559e48958920d8db7b09ab2",
+ "target": "trixie",
+ "upstream_version": "1.2.0",
+ "version": "1.2.0-1menta1~deb13+bpo"
+}

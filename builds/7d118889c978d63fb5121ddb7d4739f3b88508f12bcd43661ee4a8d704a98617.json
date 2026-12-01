@@ -1,0 +1,62 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "5f33b5cd154cca5d011a1c06aa8ac5f520a1882254058d09074d400404e64db9",
+ "build_environment": "sid",
+ "build_id": "sha256:7d118889c978d63fb5121ddb7d4739f3b88508f12bcd43661ee4a8d704a98617",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "2 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 1 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 539 build dependencies come from permitted suites ['unstable']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 539 build dependencies (53 direct, 486 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "NOT_APPLICABLE",
+   "summary": "packaging declares no package-local dependency restrictions"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 2 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:7d118889c978d63fb5121ddb7d4739f3b88508f12bcd43661ee4a8d704a98617",
+   "file": "polo_1.2.0-1menta1_amd64.deb",
+   "package": "polo",
+   "sha256": "d64c8c507bbfee6991844e8a898c949016cfd45291b3ae61e56160cfe902a505",
+   "size": 1242604,
+   "source": "polo",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-7d118889c978d63f/polo_1.2.0-1menta1_amd64.deb",
+   "version": "1.2.0-1menta1"
+  }
+ ],
+ "packaging_commit": "d0ddbfc246a5fd62b801f5c30eae7980976335fd",
+ "schema_version": 1,
+ "source_package": "polo",
+ "source_sha256": "f3bcff572361cc6d90f7f0b695fa19d063c45d746559e48958920d8db7b09ab2",
+ "target": "sid",
+ "upstream_version": "1.2.0",
+ "version": "1.2.0-1menta1"
+}
