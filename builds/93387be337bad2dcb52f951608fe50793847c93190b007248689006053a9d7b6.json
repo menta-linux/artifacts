@@ -1,0 +1,83 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "47f45aa7668f1e9fef8995d3e5f5dadfe000dfe5e61f4764d45a2f6cbbbeeadc",
+ "build_environment": "trixie-backports",
+ "build_id": "sha256:93387be337bad2dcb52f951608fe50793847c93190b007248689006053a9d7b6",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "3 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 1 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 592 build dependencies come from permitted suites ['trixie', 'trixie-backports']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 592 build dependencies (38 direct, 554 transitive)"
+  },
+  {
+   "rule": "DEP-002",
+   "status": "PASS",
+   "summary": "none of the 2 backported packages replaces a core Stable component"
+  },
+  {
+   "rule": "DEP-003",
+   "status": "PASS",
+   "summary": "backports selection is minimal and unambiguous (2 package(s))"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 3 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:93387be337bad2dcb52f951608fe50793847c93190b007248689006053a9d7b6",
+   "file": "mate-control-center-common_1.29.1+git20261130.t1796066772.ba91b10e-1menta1~deb13+bpo_all.deb",
+   "package": "mate-control-center-common",
+   "sha256": "42c83706790f30e091f91d94647ec798374bcb51960650417fa492e83cdd2a99",
+   "size": 2175924,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-93387be337bad2dc/mate-control-center-common_1.29.1+git20261130.t1796066772.ba91b10e-1menta1.deb13+bpo_all.deb",
+   "version": "1.29.1+git20261130.t1796066772.ba91b10e-1menta1~deb13+bpo"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:93387be337bad2dcb52f951608fe50793847c93190b007248689006053a9d7b6",
+   "file": "mate-control-center_1.29.1+git20261130.t1796066772.ba91b10e-1menta1~deb13+bpo_amd64.deb",
+   "package": "mate-control-center",
+   "sha256": "35b9eba12597a762cd81ad5dfcd3f3f9d305bfc558a8bce138db6a19a7ec6038",
+   "size": 388064,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-93387be337bad2dc/mate-control-center_1.29.1+git20261130.t1796066772.ba91b10e-1menta1.deb13+bpo_amd64.deb",
+   "version": "1.29.1+git20261130.t1796066772.ba91b10e-1menta1~deb13+bpo"
+  }
+ ],
+ "packaging_commit": "88b7e4d2e29c7cc7cd0954f4de9f29278039de89",
+ "schema_version": 1,
+ "source_package": "mate-control-center",
+ "source_sha256": "0863d13cc2b8d5e23017b34620b82c5d826c4cadf5898a3cafb0ffdb254138a1",
+ "target": "trixie",
+ "upstream_version": "1.29.1+git20261130.t1796066772.ba91b10e",
+ "version": "1.29.1+git20261130.t1796066772.ba91b10e-1menta1~deb13+bpo"
+}
