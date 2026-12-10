@@ -1,0 +1,53 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "ba6d666e436ab445580a391ced229076dba4ba224dbf78d52da75140d0171f6c",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:658fedd11167dd63d8abc656effecefabd770adc5c1a4fc970c28fb4cd84d82b",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:658fedd11167dd63d8abc656effecefabd770adc5c1a4fc970c28fb4cd84d82b",
+   "file": "mate-settings-daemon-common_1.29.2-1menta2~deb13_all.deb",
+   "package": "mate-settings-daemon-common",
+   "sha256": "9d9fd92b11c360ca7dc2eaac749027b317959e6dd63a91ef0b567fe2027a96aa",
+   "size": 477340,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-658fedd11167dd63/mate-settings-daemon-common_1.29.2-1menta2.deb13_all.deb",
+   "version": "1.29.2-1menta2~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:658fedd11167dd63d8abc656effecefabd770adc5c1a4fc970c28fb4cd84d82b",
+   "file": "mate-settings-daemon-dev_1.29.2-1menta2~deb13_amd64.deb",
+   "package": "mate-settings-daemon-dev",
+   "sha256": "a10fb5eb90b769956a8f47934997d0530673fa77bc6d5851860689bf32860fd2",
+   "size": 79460,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-658fedd11167dd63/mate-settings-daemon-dev_1.29.2-1menta2.deb13_amd64.deb",
+   "version": "1.29.2-1menta2~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:658fedd11167dd63d8abc656effecefabd770adc5c1a4fc970c28fb4cd84d82b",
+   "file": "mate-settings-daemon_1.29.2-1menta2~deb13_amd64.deb",
+   "package": "mate-settings-daemon",
+   "sha256": "6b3132e22a6025a40ff6a929da3e7078850e4a932217bb91dcc5504ddb120055",
+   "size": 314068,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-658fedd11167dd63/mate-settings-daemon_1.29.2-1menta2.deb13_amd64.deb",
+   "version": "1.29.2-1menta2~deb13"
+  }
+ ],
+ "packaging_commit": "ac54912d61184a9f8237d566d36dd88416be7c4a",
+ "schema_version": 1,
+ "source_package": "mate-settings-daemon",
+ "source_sha256": "854d88b27b74e2f349843da38c0e129d4fb297b754d6475b3edf53e4fddff271",
+ "target": "trixie",
+ "upstream_version": "1.29.2",
+ "version": "1.29.2-1menta2~deb13"
+}
