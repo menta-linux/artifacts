@@ -6,7 +6,7 @@
   },
   "stable": {
    "base": "trixie",
-   "snapshot": "s-4718bb919b38008f"
+   "snapshot": "s-198c3c51c8bf33b6"
   },
   "staging": {
    "base": "trixie",
@@ -17,6 +17,6 @@
    "snapshot": "s-7b6c5f829a67ac2b"
   }
  },
- "generation": 119,
+ "generation": 120,
  "schema_version": 1
 }
