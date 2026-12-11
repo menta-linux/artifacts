@@ -1,0 +1,86 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "0df3c218477df8edd0c536e980fc446272c77342c6e39fe9c7358a0c37373808",
+ "build_environment": "resolute",
+ "build_id": "sha256:94fa6cf1fc90f926470504df264291a4443fa927264ef8a6e06cd54b60c8a2bb",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:94fa6cf1fc90f926470504df264291a4443fa927264ef8a6e06cd54b60c8a2bb",
+   "file": "caja-common_1.29.2-1menta1~ubuntu26.04_all.deb",
+   "package": "caja-common",
+   "sha256": "b700dce94f2f17631c7e65a182dccc148a0ff9a11e2abe20594e2089906cb4f5",
+   "size": 2551192,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-94fa6cf1fc90f926/caja-common_1.29.2-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.2-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:94fa6cf1fc90f926470504df264291a4443fa927264ef8a6e06cd54b60c8a2bb",
+   "file": "caja_1.29.2-1menta1~ubuntu26.04_amd64.deb",
+   "package": "caja",
+   "sha256": "e45c904f189234da11a93c5b07f2e915bfd6ce869d8c42be9f3205d48d7603a1",
+   "size": 988128,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-94fa6cf1fc90f926/caja_1.29.2-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.2-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:94fa6cf1fc90f926470504df264291a4443fa927264ef8a6e06cd54b60c8a2bb",
+   "file": "gir1.2-caja-2.0_1.29.2-1menta1~ubuntu26.04_amd64.deb",
+   "package": "gir1.2-caja-2.0",
+   "sha256": "89e52624c88117c4d60faed8cc8ed56e648e21f30e17cb966ae6f9499dbb70a4",
+   "size": 24440,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-94fa6cf1fc90f926/gir1.2-caja-2.0_1.29.2-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.2-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:94fa6cf1fc90f926470504df264291a4443fa927264ef8a6e06cd54b60c8a2bb",
+   "file": "libcaja-extension-dev_1.29.2-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libcaja-extension-dev",
+   "sha256": "9856754d519c2d13630b76b45d4bc11ae61c67d6e9a8a3a7a33bc0ca6accbd58",
+   "size": 35538,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-94fa6cf1fc90f926/libcaja-extension-dev_1.29.2-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.2-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:94fa6cf1fc90f926470504df264291a4443fa927264ef8a6e06cd54b60c8a2bb",
+   "file": "libcaja-extension-doc_1.29.2-1menta1~ubuntu26.04_all.deb",
+   "package": "libcaja-extension-doc",
+   "sha256": "fd7e0c76a9c10e55c9b364e3edcdc043d55b96b01fea5cfb2ab1761ec0270c34",
+   "size": 41248,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-94fa6cf1fc90f926/libcaja-extension-doc_1.29.2-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.2-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:94fa6cf1fc90f926470504df264291a4443fa927264ef8a6e06cd54b60c8a2bb",
+   "file": "libcaja-extension1_1.29.2-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libcaja-extension1",
+   "sha256": "1f74b646e0a9e31956422b5524c5601614d8eb8ed5256741a93272f78c6358b7",
+   "size": 32866,
+   "source": "caja",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-94fa6cf1fc90f926/libcaja-extension1_1.29.2-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.2-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "6de6814c69a3b5c2410ae6db816f3e060267d69f",
+ "schema_version": 1,
+ "source_package": "caja",
+ "source_sha256": "47f755ac3c3c34d177a5793f72d14b85b909f5aa9eaacebdb1f279dcd9daa288",
+ "target": "resolute",
+ "upstream_version": "1.29.2",
+ "version": "1.29.2-1menta1~ubuntu26.04"
+}

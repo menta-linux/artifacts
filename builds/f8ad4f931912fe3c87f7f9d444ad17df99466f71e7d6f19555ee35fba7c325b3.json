@@ -1,0 +1,62 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "75719e69201aa5c324e71384a5604fcd70087e9fd11aab9dc086b64f5434a153",
+ "build_environment": "resolute",
+ "build_id": "sha256:f8ad4f931912fe3c87f7f9d444ad17df99466f71e7d6f19555ee35fba7c325b3",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "1 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "PASS",
+   "summary": "lintian: no hard-policy or new error tags (0 E, 0 W, 0 I)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 545 build dependencies come from permitted suites ['resolute', 'resolute-security', 'resolute-updates']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 545 build dependencies (53 direct, 492 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "NOT_APPLICABLE",
+   "summary": "packaging declares no package-local dependency restrictions"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 1 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:f8ad4f931912fe3c87f7f9d444ad17df99466f71e7d6f19555ee35fba7c325b3",
+   "file": "polo_1.2.1-1menta1~ubuntu26.04_amd64.deb",
+   "package": "polo",
+   "sha256": "ed5af170b25c80738abc3c741e4cbe6589a25eee5b31210d859d0177963fd05a",
+   "size": 1217540,
+   "source": "polo",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-f8ad4f931912fe3c/polo_1.2.1-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.2.1-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "546c088bd5074dd7712f09d37c1247c38610ca64",
+ "schema_version": 1,
+ "source_package": "polo",
+ "source_sha256": "a014ecd0c5a985ffdf7e111298487bc8ca951db665963f9758924e9fc532f89e",
+ "target": "resolute",
+ "upstream_version": "1.2.1",
+ "version": "1.2.1-1menta1~ubuntu26.04"
+}

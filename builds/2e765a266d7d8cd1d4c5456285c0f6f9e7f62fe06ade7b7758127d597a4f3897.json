@@ -1,0 +1,84 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "5f43494c343595b994908f0747cf3b12ce21aa249ec7b186250413d84a2c646b",
+ "build_environment": "resolute",
+ "build_id": "sha256:2e765a266d7d8cd1d4c5456285c0f6f9e7f62fe06ade7b7758127d597a4f3897",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "3 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "PASS",
+   "summary": "lintian: no hard-policy or new error tags (0 E, 0 W, 0 I)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 546 build dependencies come from permitted suites ['resolute', 'resolute-security', 'resolute-updates']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 546 build dependencies (34 direct, 512 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 3 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:2e765a266d7d8cd1d4c5456285c0f6f9e7f62fe06ade7b7758127d597a4f3897",
+   "file": "mate-settings-daemon-common_1.29.2-1menta2~ubuntu26.04_all.deb",
+   "package": "mate-settings-daemon-common",
+   "sha256": "e364ab2fcbad977d6124b8a5c2aa8ddaa56de264a4bc72230446db2e92c22c7a",
+   "size": 450672,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2e765a266d7d8cd1/mate-settings-daemon-common_1.29.2-1menta2.ubuntu26.04_all.deb",
+   "version": "1.29.2-1menta2~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2e765a266d7d8cd1d4c5456285c0f6f9e7f62fe06ade7b7758127d597a4f3897",
+   "file": "mate-settings-daemon-dev_1.29.2-1menta2~ubuntu26.04_amd64.deb",
+   "package": "mate-settings-daemon-dev",
+   "sha256": "0baa94fc123ea8ff1c00bdbf8643a465ff18ec29a6de8be23ddbae4585cd6661",
+   "size": 8220,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2e765a266d7d8cd1/mate-settings-daemon-dev_1.29.2-1menta2.ubuntu26.04_amd64.deb",
+   "version": "1.29.2-1menta2~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2e765a266d7d8cd1d4c5456285c0f6f9e7f62fe06ade7b7758127d597a4f3897",
+   "file": "mate-settings-daemon_1.29.2-1menta2~ubuntu26.04_amd64.deb",
+   "package": "mate-settings-daemon",
+   "sha256": "2b06b11ff8f5b176f653969f583743e35811cc755626b7d5587634cdbbdd30d1",
+   "size": 256634,
+   "source": "mate-settings-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2e765a266d7d8cd1/mate-settings-daemon_1.29.2-1menta2.ubuntu26.04_amd64.deb",
+   "version": "1.29.2-1menta2~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "7d2e5672c7bdc476985bc3a39885a6136ce399a8",
+ "schema_version": 1,
+ "source_package": "mate-settings-daemon",
+ "source_sha256": "854d88b27b74e2f349843da38c0e129d4fb297b754d6475b3edf53e4fddff271",
+ "target": "resolute",
+ "upstream_version": "1.29.2",
+ "version": "1.29.2-1menta2~ubuntu26.04"
+}

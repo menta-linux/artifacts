@@ -1,0 +1,64 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "e742aa7201458d279edebfb786708d613fd090c311d49122850cf8682ab21ac7",
+ "build_environment": "resolute",
+ "build_id": "sha256:48a16c4bfb56ffe2dcafef66e30b0e5d7221d2f5f570f2e02fe3f28872c24583",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:48a16c4bfb56ffe2dcafef66e30b0e5d7221d2f5f570f2e02fe3f28872c24583",
+   "file": "libmarco-dev_1.29.1-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libmarco-dev",
+   "sha256": "4eba2acd14e90a8eadcc4554485e76569cf0503b4f0f601ee7f9979cfe3b49b8",
+   "size": 29874,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-48a16c4bfb56ffe2/libmarco-dev_1.29.1-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.1-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:48a16c4bfb56ffe2dcafef66e30b0e5d7221d2f5f570f2e02fe3f28872c24583",
+   "file": "libmarco-private2_1.29.1-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libmarco-private2",
+   "sha256": "248555d8884d69955506e38a41189b801674c0e431a1028f799eb99ef54cf960",
+   "size": 292138,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-48a16c4bfb56ffe2/libmarco-private2_1.29.1-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.1-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:48a16c4bfb56ffe2dcafef66e30b0e5d7221d2f5f570f2e02fe3f28872c24583",
+   "file": "marco-common_1.29.1-1menta1~ubuntu26.04_all.deb",
+   "package": "marco-common",
+   "sha256": "60769cab258759f86bed8e67e8a01f3e201c08345da9bc41d5a17131cb30961b",
+   "size": 797148,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-48a16c4bfb56ffe2/marco-common_1.29.1-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.1-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:48a16c4bfb56ffe2dcafef66e30b0e5d7221d2f5f570f2e02fe3f28872c24583",
+   "file": "marco_1.29.1-1menta1~ubuntu26.04_amd64.deb",
+   "package": "marco",
+   "sha256": "09907fbf9e30f2d024d2ad6d5c0bac74eb2e9a46cceddef3a1c5aa401407b795",
+   "size": 41504,
+   "source": "marco",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-48a16c4bfb56ffe2/marco_1.29.1-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.1-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "15378f7e6f05653ee7c4169e3ae3e3f4bc9ef5a0",
+ "schema_version": 1,
+ "source_package": "marco",
+ "source_sha256": "94066fff18837179a08b3400960bb80602d912363c134743d3c24f802ab940ed",
+ "target": "resolute",
+ "upstream_version": "1.29.1",
+ "version": "1.29.1-1menta1~ubuntu26.04"
+}
