@@ -1,0 +1,62 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "9306a62f5cd4b4991e887817ac124b7746bcd124c0057e19387e6e3307079fd1",
+ "build_environment": "resolute",
+ "build_id": "sha256:9d16f88650db9e69dc98ca194fe4ecd1a73c08dce5ecb2e7ef62ebeb0bda68c5",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "1 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "PASS",
+   "summary": "lintian: no hard-policy or new error tags (0 E, 0 W, 0 I)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 545 build dependencies come from permitted suites ['resolute', 'resolute-security', 'resolute-updates']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 545 build dependencies (53 direct, 492 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 1 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:9d16f88650db9e69dc98ca194fe4ecd1a73c08dce5ecb2e7ef62ebeb0bda68c5",
+   "file": "polo_1.2.1+git20261211.t1797024006.91d742d-1menta1~ubuntu26.04_amd64.deb",
+   "package": "polo",
+   "sha256": "4dc954e6b3d92a011fa9226ee0ad4e0fc48fdf3da7e79d3a34efdc63c5f7d50c",
+   "size": 1217636,
+   "source": "polo",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-9d16f88650db9e69/polo_1.2.1+git20261211.t1797024006.91d742d-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.2.1+git20261211.t1797024006.91d742d-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "5d1380b623de44de15ab35e7aecb211fde052c8c",
+ "schema_version": 1,
+ "source_package": "polo",
+ "source_sha256": "902aee549548eb4539acad00de9bb2ca62266b31c1fc102a194053afc5551079",
+ "target": "resolute",
+ "upstream_version": "1.2.1+git20261211.t1797024006.91d742d",
+ "version": "1.2.1+git20261211.t1797024006.91d742d-1menta1~ubuntu26.04"
+}

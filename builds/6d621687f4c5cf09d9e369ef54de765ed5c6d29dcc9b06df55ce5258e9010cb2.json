@@ -1,0 +1,62 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "5d07929d4500a80cd3d30b70cf70375f01502db2ff959e5016e5af62e2d62dea",
+ "build_environment": "sid",
+ "build_id": "sha256:6d621687f4c5cf09d9e369ef54de765ed5c6d29dcc9b06df55ce5258e9010cb2",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "2 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 2 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 539 build dependencies come from permitted suites ['unstable']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 539 build dependencies (53 direct, 486 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 2 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:6d621687f4c5cf09d9e369ef54de765ed5c6d29dcc9b06df55ce5258e9010cb2",
+   "file": "polo_1.2.1+git20261211.t1797024006.91d742d-1menta1_amd64.deb",
+   "package": "polo",
+   "sha256": "7ef9cffe4d98ab9c1e4e01ca9ee36a13a017206b81e303ef15a14d5734da2b71",
+   "size": 1245816,
+   "source": "polo",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-6d621687f4c5cf09/polo_1.2.1+git20261211.t1797024006.91d742d-1menta1_amd64.deb",
+   "version": "1.2.1+git20261211.t1797024006.91d742d-1menta1"
+  }
+ ],
+ "packaging_commit": "5d1380b623de44de15ab35e7aecb211fde052c8c",
+ "schema_version": 1,
+ "source_package": "polo",
+ "source_sha256": "902aee549548eb4539acad00de9bb2ca62266b31c1fc102a194053afc5551079",
+ "target": "sid",
+ "upstream_version": "1.2.1+git20261211.t1797024006.91d742d",
+ "version": "1.2.1+git20261211.t1797024006.91d742d-1menta1"
+}
