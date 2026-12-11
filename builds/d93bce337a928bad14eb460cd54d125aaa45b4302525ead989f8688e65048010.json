@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "1179a600d6238ddf6cca56c08679f6ff55596621af93d68d5f878c855c5701ea",
+ "build_environment": "resolute",
+ "build_id": "sha256:d93bce337a928bad14eb460cd54d125aaa45b4302525ead989f8688e65048010",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:d93bce337a928bad14eb460cd54d125aaa45b4302525ead989f8688e65048010",
+   "file": "mate-media-common_1.29.0-1menta2~ubuntu26.04_all.deb",
+   "package": "mate-media-common",
+   "sha256": "271180b4d4cfe8d5dfcad481bf6d2fcf9baec16475d517c331c90985e69568eb",
+   "size": 185552,
+   "source": "mate-media",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-d93bce337a928bad/mate-media-common_1.29.0-1menta2.ubuntu26.04_all.deb",
+   "version": "1.29.0-1menta2~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:d93bce337a928bad14eb460cd54d125aaa45b4302525ead989f8688e65048010",
+   "file": "mate-media_1.29.0-1menta2~ubuntu26.04_amd64.deb",
+   "package": "mate-media",
+   "sha256": "675f0eb82588b30845bba5f61658f2a6852f69d8d5907350da40e5061483f847",
+   "size": 104070,
+   "source": "mate-media",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-d93bce337a928bad/mate-media_1.29.0-1menta2.ubuntu26.04_amd64.deb",
+   "version": "1.29.0-1menta2~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "567c5444586770fe01f791e3b760b2a756570a60",
+ "schema_version": 1,
+ "source_package": "mate-media",
+ "source_sha256": "adeeac098b07c708736edd023617339f3019f02bb7a60c52cb68164a64d6e4b7",
+ "target": "resolute",
+ "upstream_version": "1.29.0",
+ "version": "1.29.0-1menta2~ubuntu26.04"
+}

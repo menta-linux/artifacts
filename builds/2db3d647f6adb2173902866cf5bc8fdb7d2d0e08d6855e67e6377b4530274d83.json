@@ -1,0 +1,95 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "37814fcfe7b41276eebc64b898f8eec95b0ad3f15667a49b38d9e867e6d63453",
+ "build_environment": "resolute",
+ "build_id": "sha256:2db3d647f6adb2173902866cf5bc8fdb7d2d0e08d6855e67e6377b4530274d83",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "4 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "PASS",
+   "summary": "lintian: no hard-policy or new error tags (0 E, 0 W, 0 I)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 504 build dependencies come from permitted suites ['resolute', 'resolute-security', 'resolute-updates']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 504 build dependencies (25 direct, 479 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 4 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2db3d647f6adb2173902866cf5bc8fdb7d2d0e08d6855e67e6377b4530274d83",
+   "file": "libmatedict-dev_1.29.1+git20261127.t1795744120.c045dfb7-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libmatedict-dev",
+   "sha256": "416458cfd759c18ef32705c213300bb1d7c9c76ad8ae883cb02867acccc91d0c",
+   "size": 19016,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2db3d647f6adb217/libmatedict-dev_1.29.1+git20261127.t1795744120.c045dfb7-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2db3d647f6adb2173902866cf5bc8fdb7d2d0e08d6855e67e6377b4530274d83",
+   "file": "libmatedict6_1.29.1+git20261127.t1795744120.c045dfb7-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libmatedict6",
+   "sha256": "bcaae2b7da27c8eee3cec92a4cf3d678cbd765e9414cf0ae04667fb6eeaea50f",
+   "size": 55856,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2db3d647f6adb217/libmatedict6_1.29.1+git20261127.t1795744120.c045dfb7-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:2db3d647f6adb2173902866cf5bc8fdb7d2d0e08d6855e67e6377b4530274d83",
+   "file": "mate-utils-common_1.29.1+git20261127.t1795744120.c045dfb7-1menta1~ubuntu26.04_all.deb",
+   "package": "mate-utils-common",
+   "sha256": "793e657fca0253210d9a3f584cd8626dc45a134bed6c7d757aeb00eaa3ffcf7e",
+   "size": 6690418,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2db3d647f6adb217/mate-utils-common_1.29.1+git20261127.t1795744120.c045dfb7-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:2db3d647f6adb2173902866cf5bc8fdb7d2d0e08d6855e67e6377b4530274d83",
+   "file": "mate-utils_1.29.1+git20261127.t1795744120.c045dfb7-1menta1~ubuntu26.04_amd64.deb",
+   "package": "mate-utils",
+   "sha256": "5af3cbbd811304e2df73fb309db11186e27ea244210765166631cece1bc2e244",
+   "size": 235900,
+   "source": "mate-utils",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-2db3d647f6adb217/mate-utils_1.29.1+git20261127.t1795744120.c045dfb7-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "5e59ef7cc4261a3cbbda133bc03d20164093b7dc",
+ "schema_version": 1,
+ "source_package": "mate-utils",
+ "source_sha256": "00322d4d81fedc1c2719379dbe4bbb73ec69943b7f882065995841685456d35e",
+ "target": "resolute",
+ "upstream_version": "1.29.1+git20261127.t1795744120.c045dfb7",
+ "version": "1.29.1+git20261127.t1795744120.c045dfb7-1menta1~ubuntu26.04"
+}

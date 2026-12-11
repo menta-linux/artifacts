@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "1ded017c46e7b850a7f6ec82035db2367ff7ec792b0f5445ca33499c70d4699d",
+ "build_environment": "resolute",
+ "build_id": "sha256:30acf85e6ad64f4e6b72ea1c17e3cfe771216ece1add0483c705498533a8456b",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:30acf85e6ad64f4e6b72ea1c17e3cfe771216ece1add0483c705498533a8456b",
+   "file": "mate-notification-daemon-common_1.29.0+git20261127.t1795793903.c1cce59-1menta1~ubuntu26.04_all.deb",
+   "package": "mate-notification-daemon-common",
+   "sha256": "5ffe4b323a2763a4d1e52afe35b7716f150285229ba1beff322290d3f7fee50f",
+   "size": 86244,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-30acf85e6ad64f4e/mate-notification-daemon-common_1.29.0+git20261127.t1795793903.c1cce59-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:30acf85e6ad64f4e6b72ea1c17e3cfe771216ece1add0483c705498533a8456b",
+   "file": "mate-notification-daemon_1.29.0+git20261127.t1795793903.c1cce59-1menta1~ubuntu26.04_amd64.deb",
+   "package": "mate-notification-daemon",
+   "sha256": "4b3755feec1fe3c15aec6ea4f70fcf5d96c5e772efbc92f4c79cdf01787a1f4c",
+   "size": 78106,
+   "source": "mate-notification-daemon",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-30acf85e6ad64f4e/mate-notification-daemon_1.29.0+git20261127.t1795793903.c1cce59-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "1ef65fc54f16a3ce450cee420a755895ab88adb8",
+ "schema_version": 1,
+ "source_package": "mate-notification-daemon",
+ "source_sha256": "6622e59e36646a36767ea30c013352b77e646617b32a793ee19f19884d768260",
+ "target": "resolute",
+ "upstream_version": "1.29.0+git20261127.t1795793903.c1cce59",
+ "version": "1.29.0+git20261127.t1795793903.c1cce59-1menta1~ubuntu26.04"
+}

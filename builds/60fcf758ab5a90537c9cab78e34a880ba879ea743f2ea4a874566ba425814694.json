@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "f8c1ab220965072ebd71a2f8439e88e88fda270e833d355474b4e2cc2f4234da",
+ "build_environment": "resolute",
+ "build_id": "sha256:60fcf758ab5a90537c9cab78e34a880ba879ea743f2ea4a874566ba425814694",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:60fcf758ab5a90537c9cab78e34a880ba879ea743f2ea4a874566ba425814694",
+   "file": "mate-applets-common_1.28.1+git20261127.t1795822478.aaa27bcf-1menta1~ubuntu26.04_all.deb",
+   "package": "mate-applets-common",
+   "sha256": "1759da78a1a7a06943b70129866363fda6d5896b60577ee1cd72d0cc048d0a0f",
+   "size": 7623118,
+   "source": "mate-applets",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-60fcf758ab5a9053/mate-applets-common_1.28.1+git20261127.t1795822478.aaa27bcf-1menta1.ubuntu26.04_all.deb",
+   "version": "1.28.1+git20261127.t1795822478.aaa27bcf-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:60fcf758ab5a90537c9cab78e34a880ba879ea743f2ea4a874566ba425814694",
+   "file": "mate-applets_1.28.1+git20261127.t1795822478.aaa27bcf-1menta1~ubuntu26.04_amd64.deb",
+   "package": "mate-applets",
+   "sha256": "b408f64709c21c665f9e21ddb0f90b775846d6b79163d29ed014d48b04070741",
+   "size": 213418,
+   "source": "mate-applets",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-60fcf758ab5a9053/mate-applets_1.28.1+git20261127.t1795822478.aaa27bcf-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.28.1+git20261127.t1795822478.aaa27bcf-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "8b2288d62366e41bdc619f3f39ae330b33702bed",
+ "schema_version": 1,
+ "source_package": "mate-applets",
+ "source_sha256": "9bec80120a83e377e35f44d893b72184045f639fe092edc1cc1138be5ebfa53e",
+ "target": "resolute",
+ "upstream_version": "1.28.1+git20261127.t1795822478.aaa27bcf",
+ "version": "1.28.1+git20261127.t1795822478.aaa27bcf-1menta1~ubuntu26.04"
+}

@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "e0c30e35c73a325256a48d7b4911a49949d95eea75338fd8108befb49a0c7234",
+ "build_environment": "resolute",
+ "build_id": "sha256:17df22f3876a76b45ca22871f855d9ad83e494003e7bdeb677b27b15ec74e042",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:17df22f3876a76b45ca22871f855d9ad83e494003e7bdeb677b27b15ec74e042",
+   "file": "mate-control-center-common_1.29.1+git20261130.t1796066772.ba91b10e-1menta2~ubuntu26.04_all.deb",
+   "package": "mate-control-center-common",
+   "sha256": "f75ab7863ef06415f8a2627e699572ba7dec0104b102968901848214d7bbc561",
+   "size": 2303104,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-17df22f3876a76b4/mate-control-center-common_1.29.1+git20261130.t1796066772.ba91b10e-1menta2.ubuntu26.04_all.deb",
+   "version": "1.29.1+git20261130.t1796066772.ba91b10e-1menta2~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:17df22f3876a76b45ca22871f855d9ad83e494003e7bdeb677b27b15ec74e042",
+   "file": "mate-control-center_1.29.1+git20261130.t1796066772.ba91b10e-1menta2~ubuntu26.04_amd64.deb",
+   "package": "mate-control-center",
+   "sha256": "2f05baa68a4fc281b661bd557ef4adda7821971a3c72de06b79a05c542f8d79f",
+   "size": 422846,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-17df22f3876a76b4/mate-control-center_1.29.1+git20261130.t1796066772.ba91b10e-1menta2.ubuntu26.04_amd64.deb",
+   "version": "1.29.1+git20261130.t1796066772.ba91b10e-1menta2~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "22698feeed71890432f45ab40e265e5fdc21234b",
+ "schema_version": 1,
+ "source_package": "mate-control-center",
+ "source_sha256": "0863d13cc2b8d5e23017b34620b82c5d826c4cadf5898a3cafb0ffdb254138a1",
+ "target": "resolute",
+ "upstream_version": "1.29.1+git20261130.t1796066772.ba91b10e",
+ "version": "1.29.1+git20261130.t1796066772.ba91b10e-1menta2~ubuntu26.04"
+}

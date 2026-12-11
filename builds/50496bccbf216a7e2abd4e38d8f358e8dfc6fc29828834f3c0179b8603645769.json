@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "b55a9612bd2b90957c227f30f834903d5cfa7aac3353b3597abdc8fc8381ab61",
+ "build_environment": "resolute",
+ "build_id": "sha256:50496bccbf216a7e2abd4e38d8f358e8dfc6fc29828834f3c0179b8603645769",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:50496bccbf216a7e2abd4e38d8f358e8dfc6fc29828834f3c0179b8603645769",
+   "file": "mate-power-manager-common_1.29.1-1menta1~ubuntu26.04_all.deb",
+   "package": "mate-power-manager-common",
+   "sha256": "0dd2509926eb7539d142476c959f8879b35af905b5cbedb9514043cebfcc1cdd",
+   "size": 6126068,
+   "source": "mate-power-manager",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-50496bccbf216a7e/mate-power-manager-common_1.29.1-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.1-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:50496bccbf216a7e2abd4e38d8f358e8dfc6fc29828834f3c0179b8603645769",
+   "file": "mate-power-manager_1.29.1-1menta1~ubuntu26.04_amd64.deb",
+   "package": "mate-power-manager",
+   "sha256": "2b5916b71214fd8f7e45f50a57e4a3cbaf6276dbabe285dc6bf04d01fc0d15a3",
+   "size": 129872,
+   "source": "mate-power-manager",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-50496bccbf216a7e/mate-power-manager_1.29.1-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.1-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "e3100b598f66304e6261a6c458a20f99b32711a0",
+ "schema_version": 1,
+ "source_package": "mate-power-manager",
+ "source_sha256": "2f3604ff1cb6ad8f6ac17780d042481fba6c29687e346029e5120fe5f34a2d8c",
+ "target": "resolute",
+ "upstream_version": "1.29.1",
+ "version": "1.29.1-1menta1~ubuntu26.04"
+}
