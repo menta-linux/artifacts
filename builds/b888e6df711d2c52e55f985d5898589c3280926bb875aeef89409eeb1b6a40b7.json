@@ -1,0 +1,62 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "03648bffa08d985d19800cc973c4059247028f44ea1aae28b3652736208526c8",
+ "build_environment": "resolute",
+ "build_id": "sha256:b888e6df711d2c52e55f985d5898589c3280926bb875aeef89409eeb1b6a40b7",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "1 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "PASS",
+   "summary": "lintian: no hard-policy or new error tags (0 E, 0 W, 0 I)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 450 build dependencies come from permitted suites ['resolute', 'resolute-security', 'resolute-updates']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 450 build dependencies (9 direct, 441 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "NOT_APPLICABLE",
+   "summary": "packaging declares no package-local dependency restrictions"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 1 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:b888e6df711d2c52e55f985d5898589c3280926bb875aeef89409eeb1b6a40b7",
+   "file": "mate-fprint_1.0.0-1menta1~ubuntu26.04_amd64.deb",
+   "package": "mate-fprint",
+   "sha256": "98c6a948945e7dd744b6f73de1bac29c5b3f3e6dedd04bd5d012ea4c2fcec849",
+   "size": 23882,
+   "source": "mate-fprint",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b888e6df711d2c52/mate-fprint_1.0.0-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.0.0-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "188cc944c4b267f7be34f14d5f906994d0afff85",
+ "schema_version": 1,
+ "source_package": "mate-fprint",
+ "source_sha256": "355cf0f624a8f8e414f9ba98e51d3bb49977e88f402cd50026eee9ed404d17d7",
+ "target": "resolute",
+ "upstream_version": "1.0.0",
+ "version": "1.0.0-1menta1~ubuntu26.04"
+}

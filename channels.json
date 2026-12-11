@@ -1,5 +1,9 @@
 {
  "channels": {
+  "resolute": {
+   "base": "resolute",
+   "snapshot": "s-336a65922f085562"
+  },
   "stable": {
    "base": "trixie",
    "snapshot": "s-4718bb919b38008f"
@@ -13,6 +17,6 @@
    "snapshot": "s-7b6c5f829a67ac2b"
   }
  },
- "generation": 103,
+ "generation": 105,
  "schema_version": 1
 }
