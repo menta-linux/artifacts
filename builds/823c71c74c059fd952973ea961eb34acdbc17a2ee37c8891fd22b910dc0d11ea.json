@@ -1,0 +1,31 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "117827ea96f53fe30deabde1a0d488335b0571131ba70ac189263fb3fa094811",
+ "build_environment": "resolute",
+ "build_id": "sha256:823c71c74c059fd952973ea961eb34acdbc17a2ee37c8891fd22b910dc0d11ea",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:823c71c74c059fd952973ea961eb34acdbc17a2ee37c8891fd22b910dc0d11ea",
+   "file": "mate-fprint_1.0.0-1menta1~ubuntu26.04_amd64.deb",
+   "package": "mate-fprint",
+   "sha256": "98c6a948945e7dd744b6f73de1bac29c5b3f3e6dedd04bd5d012ea4c2fcec849",
+   "size": 23882,
+   "source": "mate-fprint",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-823c71c74c059fd9/mate-fprint_1.0.0-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.0.0-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "e1caad4d2d4051a24dc95c39c1404b95068d0c02",
+ "schema_version": 1,
+ "source_package": "mate-fprint",
+ "source_sha256": "355cf0f624a8f8e414f9ba98e51d3bb49977e88f402cd50026eee9ed404d17d7",
+ "target": "resolute",
+ "upstream_version": "1.0.0",
+ "version": "1.0.0-1menta1~ubuntu26.04"
+}
