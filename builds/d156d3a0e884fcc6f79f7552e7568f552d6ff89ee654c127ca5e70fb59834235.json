@@ -1,0 +1,97 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "ae4682dbe68aae1d5ed72c91920cb17af7e27bd264fbfe9bf3f6e6aac1e66c11",
+ "build_environment": "resolute",
+ "build_id": "sha256:d156d3a0e884fcc6f79f7552e7568f552d6ff89ee654c127ca5e70fb59834235",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:d156d3a0e884fcc6f79f7552e7568f552d6ff89ee654c127ca5e70fb59834235",
+   "file": "gir1.2-matedesktop-2.0_1.29.5-1menta1~ubuntu26.04_amd64.deb",
+   "package": "gir1.2-matedesktop-2.0",
+   "sha256": "8717be068f70fb9bbf70491e29f9bafe5b0d5a402a91cc1ea8e90e4acafff72c",
+   "size": 23614,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-d156d3a0e884fcc6/gir1.2-matedesktop-2.0_1.29.5-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.5-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:d156d3a0e884fcc6f79f7552e7568f552d6ff89ee654c127ca5e70fb59834235",
+   "file": "libmate-desktop-2-17t64_1.29.5-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libmate-desktop-2-17t64",
+   "sha256": "1d41555c6fe9ff76e9d77b0c322cb9c69548974a29799ad8fd4c4fd6c70eb3bf",
+   "size": 130954,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-d156d3a0e884fcc6/libmate-desktop-2-17t64_1.29.5-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.5-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:d156d3a0e884fcc6f79f7552e7568f552d6ff89ee654c127ca5e70fb59834235",
+   "file": "libmate-desktop-dev_1.29.5-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libmate-desktop-dev",
+   "sha256": "c65644a57c6fc55a1df20020a312ac43d8eb31b2919944a10db89f2a06e59ad7",
+   "size": 47808,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-d156d3a0e884fcc6/libmate-desktop-dev_1.29.5-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.5-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:d156d3a0e884fcc6f79f7552e7568f552d6ff89ee654c127ca5e70fb59834235",
+   "file": "libmate-desktop-doc_1.29.5-1menta1~ubuntu26.04_all.deb",
+   "package": "libmate-desktop-doc",
+   "sha256": "28ec5440713c9bb1c2760416bfc5c87e1c0eb7143400251b5d7701833bc02e54",
+   "size": 37846,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-d156d3a0e884fcc6/libmate-desktop-doc_1.29.5-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.5-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:d156d3a0e884fcc6f79f7552e7568f552d6ff89ee654c127ca5e70fb59834235",
+   "file": "mate-desktop-common_1.29.5-1menta1~ubuntu26.04_all.deb",
+   "package": "mate-desktop-common",
+   "sha256": "f349f15f669b6584b6d855abd6064d071c0752997f8cb4531e542d042d505812",
+   "size": 582460,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-d156d3a0e884fcc6/mate-desktop-common_1.29.5-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.5-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:d156d3a0e884fcc6f79f7552e7568f552d6ff89ee654c127ca5e70fb59834235",
+   "file": "mate-desktop_1.29.5-1menta1~ubuntu26.04_amd64.deb",
+   "package": "mate-desktop",
+   "sha256": "0af57b13a12621938ac7d5ddb5cdc159c5885ac89e3801414fdd85d0b0fe2236",
+   "size": 36008,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-d156d3a0e884fcc6/mate-desktop_1.29.5-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.5-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:d156d3a0e884fcc6f79f7552e7568f552d6ff89ee654c127ca5e70fb59834235",
+   "file": "mate-wayland-protocols_1.29.5-1menta1~ubuntu26.04_all.deb",
+   "package": "mate-wayland-protocols",
+   "sha256": "b657fe2420c33d687868bfd49a638039b0c4bdcf9e5e3e89f849a24af75b4c7b",
+   "size": 22002,
+   "source": "mate-desktop",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-d156d3a0e884fcc6/mate-wayland-protocols_1.29.5-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.5-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "f110ca0ae82abf7e8534d026d8c0d89385525394",
+ "schema_version": 1,
+ "source_package": "mate-desktop",
+ "source_sha256": "253ac0b3ec9be4660bb1d887a191f304c465acf3de9cc491aaf82f2047058c22",
+ "target": "resolute",
+ "upstream_version": "1.29.5",
+ "version": "1.29.5-1menta1~ubuntu26.04"
+}
