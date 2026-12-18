@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "fffe1b175f2002a2cd0a8493e6cba1032147e0ade9498e4e1350ffd66ada2d6e",
+ "build_environment": "sid",
+ "build_id": "sha256:aedcf40f0921a17cf176978728e53c7b4b6ae0c789a230d7edd89afc1de56550",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:aedcf40f0921a17cf176978728e53c7b4b6ae0c789a230d7edd89afc1de56550",
+   "file": "mate-system-monitor-common_1.28.2-2menta1_all.deb",
+   "package": "mate-system-monitor-common",
+   "sha256": "ffd2a40873962effcc47572cd729a674947c82708794876c6206d84d9fd12689",
+   "size": 1888028,
+   "source": "mate-system-monitor",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-aedcf40f0921a17c/mate-system-monitor-common_1.28.2-2menta1_all.deb",
+   "version": "1.28.2-2menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:aedcf40f0921a17cf176978728e53c7b4b6ae0c789a230d7edd89afc1de56550",
+   "file": "mate-system-monitor_1.28.2-2menta1_amd64.deb",
+   "package": "mate-system-monitor",
+   "sha256": "7531bf38b9f002852eb02989fc6aff7f54bbc6172adbcbe1ca3489500fa1702e",
+   "size": 130816,
+   "source": "mate-system-monitor",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-aedcf40f0921a17c/mate-system-monitor_1.28.2-2menta1_amd64.deb",
+   "version": "1.28.2-2menta1"
+  }
+ ],
+ "packaging_commit": "60fc757ca16755c8c15c51ab0780c6a0a0c4d098",
+ "schema_version": 1,
+ "source_package": "mate-system-monitor",
+ "source_sha256": "c266372adcffa50355d16c315489dbb61a000821866f26532d2ac41a80b81c04",
+ "target": "sid",
+ "upstream_version": "1.28.2",
+ "version": "1.28.2-2menta1"
+}

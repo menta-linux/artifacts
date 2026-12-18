@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "d8a6d57da270cd0c2d9e523e0865457938741f31fbbf224aac80f6e1b405dbf5",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:28f8479f57632858897acf12b65cb549a769ff3f8a6bc68264116a30a0451da5",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:28f8479f57632858897acf12b65cb549a769ff3f8a6bc68264116a30a0451da5",
+   "file": "engrampa-common_1.29.0-1menta1~deb13_all.deb",
+   "package": "engrampa-common",
+   "sha256": "af3acd411a8f9061b5216c041fde3940d1544b450c48d51472823abb8eef6a3b",
+   "size": 937576,
+   "source": "engrampa",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-28f8479f57632858/engrampa-common_1.29.0-1menta1.deb13_all.deb",
+   "version": "1.29.0-1menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:28f8479f57632858897acf12b65cb549a769ff3f8a6bc68264116a30a0451da5",
+   "file": "engrampa_1.29.0-1menta1~deb13_amd64.deb",
+   "package": "engrampa",
+   "sha256": "65aac0aaf0db1b673b7b9d58b336c2c3834e78f38ee51c9fd55db9fbc5c27207",
+   "size": 241748,
+   "source": "engrampa",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-28f8479f57632858/engrampa_1.29.0-1menta1.deb13_amd64.deb",
+   "version": "1.29.0-1menta1~deb13"
+  }
+ ],
+ "packaging_commit": "da448f7045983241cf58a22c62ac76e232468551",
+ "schema_version": 1,
+ "source_package": "engrampa",
+ "source_sha256": "9e1b7cc8533d6f8663c3f4da22c9d224820dccfd014bda79b86b4e92d90f6709",
+ "target": "trixie",
+ "upstream_version": "1.29.0",
+ "version": "1.29.0-1menta1~deb13"
+}

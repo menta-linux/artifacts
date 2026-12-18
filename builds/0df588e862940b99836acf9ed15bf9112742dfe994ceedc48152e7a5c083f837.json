@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "dca29857e6cd92811e386169979ff2e4e80384495a70fbb1f843cd5030d6e12c",
+ "build_environment": "resolute",
+ "build_id": "sha256:0df588e862940b99836acf9ed15bf9112742dfe994ceedc48152e7a5c083f837",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:0df588e862940b99836acf9ed15bf9112742dfe994ceedc48152e7a5c083f837",
+   "file": "engrampa-common_1.29.0-1menta1~ubuntu26.04_all.deb",
+   "package": "engrampa-common",
+   "sha256": "1562d03cbee72b20b504e73fddcf70edc79c68619d3eb118f75bbbd63a21deda",
+   "size": 995550,
+   "source": "engrampa",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0df588e862940b99/engrampa-common_1.29.0-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.0-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:0df588e862940b99836acf9ed15bf9112742dfe994ceedc48152e7a5c083f837",
+   "file": "engrampa_1.29.0-1menta1~ubuntu26.04_amd64.deb",
+   "package": "engrampa",
+   "sha256": "7c18e234ddbb32c2533f666bee93ad15a88a37c893240ad62b73d74f000bbd72",
+   "size": 250018,
+   "source": "engrampa",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0df588e862940b99/engrampa_1.29.0-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.0-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "da448f7045983241cf58a22c62ac76e232468551",
+ "schema_version": 1,
+ "source_package": "engrampa",
+ "source_sha256": "9e1b7cc8533d6f8663c3f4da22c9d224820dccfd014bda79b86b4e92d90f6709",
+ "target": "resolute",
+ "upstream_version": "1.29.0",
+ "version": "1.29.0-1menta1~ubuntu26.04"
+}

@@ -1,0 +1,31 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "64e1411e35fee60f2ed30e691e7e2ac21637da88541588718e3dd90c6ee2e146",
+ "build_environment": "resolute",
+ "build_id": "sha256:b0e224e4554e4508551a0c6a9a5c1286a77f66a2a2ccf06d340796aee5d06d31",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:b0e224e4554e4508551a0c6a9a5c1286a77f66a2a2ccf06d340796aee5d06d31",
+   "file": "xdg-desktop-portal-wlr_0.9.0-1menta1~ubuntu26.04_amd64.deb",
+   "package": "xdg-desktop-portal-wlr",
+   "sha256": "c2ebd9e445c1b88f63f9338bb2687d529d74a4bd4961620140818e78ece8c165",
+   "size": 54968,
+   "source": "xdg-desktop-portal-wlr",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b0e224e4554e4508/xdg-desktop-portal-wlr_0.9.0-1menta1.ubuntu26.04_amd64.deb",
+   "version": "0.9.0-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "97b20a6f3e00836dd5941b8d52bbb0925dac22f0",
+ "schema_version": 1,
+ "source_package": "xdg-desktop-portal-wlr",
+ "source_sha256": "45e5c2d1a80f622892a00c980aca4bc50b6966137886892529f935caf0724172",
+ "target": "resolute",
+ "upstream_version": "0.9.0",
+ "version": "0.9.0-1menta1~ubuntu26.04"
+}

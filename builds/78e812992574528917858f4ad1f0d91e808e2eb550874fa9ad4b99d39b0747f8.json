@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "0ea5f6479384cc9cc5299cdda481770e09160889fd941b5cc9359ff884072022",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:78e812992574528917858f4ad1f0d91e808e2eb550874fa9ad4b99d39b0747f8",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:78e812992574528917858f4ad1f0d91e808e2eb550874fa9ad4b99d39b0747f8",
+   "file": "mate-system-monitor-common_1.28.2-2menta1~deb13_all.deb",
+   "package": "mate-system-monitor-common",
+   "sha256": "9dbfd7bdc13cf9347c1252a215a48e602c39cca3b297d11070ec6c2c5645a2ad",
+   "size": 1887260,
+   "source": "mate-system-monitor",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-78e8129925745289/mate-system-monitor-common_1.28.2-2menta1.deb13_all.deb",
+   "version": "1.28.2-2menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:78e812992574528917858f4ad1f0d91e808e2eb550874fa9ad4b99d39b0747f8",
+   "file": "mate-system-monitor_1.28.2-2menta1~deb13_amd64.deb",
+   "package": "mate-system-monitor",
+   "sha256": "dd7ce18c0c039acc76a4f7c7e9129fc8a6c4e8d380f3824703f9d49ee0ee3f80",
+   "size": 119044,
+   "source": "mate-system-monitor",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-78e8129925745289/mate-system-monitor_1.28.2-2menta1.deb13_amd64.deb",
+   "version": "1.28.2-2menta1~deb13"
+  }
+ ],
+ "packaging_commit": "60fc757ca16755c8c15c51ab0780c6a0a0c4d098",
+ "schema_version": 1,
+ "source_package": "mate-system-monitor",
+ "source_sha256": "c266372adcffa50355d16c315489dbb61a000821866f26532d2ac41a80b81c04",
+ "target": "trixie",
+ "upstream_version": "1.28.2",
+ "version": "1.28.2-2menta1~deb13"
+}
