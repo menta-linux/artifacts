@@ -1,0 +1,73 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "36f46e8038bc56ad8bc5d8709816a9cfd2a94c7e9f8036ec5a19e8bc2334b3b9",
+ "build_environment": "sid",
+ "build_id": "sha256:0ffb2146d8df00bd0e6976db85a09bb275476798c251135f6ce4fdd093d57549",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "3 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "INFO",
+   "summary": "lintian: 1 error-level tag(s) recorded (no same-tool baseline to compare against)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 593 build dependencies come from permitted suites ['unstable']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 593 build dependencies (39 direct, 554 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 3 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:0ffb2146d8df00bd0e6976db85a09bb275476798c251135f6ce4fdd093d57549",
+   "file": "mate-control-center-common_1.29.1+git20261217.t1797468511.fa8342e7-1menta1_all.deb",
+   "package": "mate-control-center-common",
+   "sha256": "d8486992275d16dc7d1dfc667581607e2ce52cf14d708c8d3c687e3cd661c9d1",
+   "size": 2175264,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0ffb2146d8df00bd/mate-control-center-common_1.29.1+git20261217.t1797468511.fa8342e7-1menta1_all.deb",
+   "version": "1.29.1+git20261217.t1797468511.fa8342e7-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:0ffb2146d8df00bd0e6976db85a09bb275476798c251135f6ce4fdd093d57549",
+   "file": "mate-control-center_1.29.1+git20261217.t1797468511.fa8342e7-1menta1_amd64.deb",
+   "package": "mate-control-center",
+   "sha256": "97d97d47ce2f369b5299a0ef6270948539e4e20f268302e1ce1a84fdcbc59841",
+   "size": 426316,
+   "source": "mate-control-center",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-0ffb2146d8df00bd/mate-control-center_1.29.1+git20261217.t1797468511.fa8342e7-1menta1_amd64.deb",
+   "version": "1.29.1+git20261217.t1797468511.fa8342e7-1menta1"
+  }
+ ],
+ "packaging_commit": "ed70a3dfb0c51b9b2e9c047f761c9a42250ab07f",
+ "schema_version": 1,
+ "source_package": "mate-control-center",
+ "source_sha256": "9db9c01f548ce924658983f9f10457ed0c3798d0de1fcbf14f60b9eb8bd4d7ee",
+ "target": "sid",
+ "upstream_version": "1.29.1+git20261217.t1797468511.fa8342e7",
+ "version": "1.29.1+git20261217.t1797468511.fa8342e7-1menta1"
+}
