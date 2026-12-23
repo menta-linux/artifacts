@@ -1,0 +1,139 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "26ba312f9607b4d613f8fcbce62b5ebe9fd371189def299ffb5c19fb0ecefd8c",
+ "build_environment": "resolute",
+ "build_id": "sha256:49c0fed40268b32ccb7af9f27df70d4288dcb228b94afd88bc3fa5b8a5b79595",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [
+  {
+   "rule": "PKG-010",
+   "status": "PASS",
+   "summary": "8 .deb(s), checksums, versions, source digest and ownership consistent"
+  },
+  {
+   "rule": "PKG-009",
+   "status": "PASS",
+   "summary": "lintian: no hard-policy or new error tags (0 E, 0 W, 0 I)"
+  },
+  {
+   "rule": "BLD-002",
+   "status": "PASS",
+   "summary": "all 695 build dependencies come from permitted suites ['resolute', 'resolute-security', 'resolute-updates']"
+  },
+  {
+   "rule": "DEP-001",
+   "status": "PASS",
+   "summary": "complete provenance for 695 build dependencies (30 direct, 665 transitive)"
+  },
+  {
+   "rule": "DEP-005",
+   "status": "PASS",
+   "summary": "no package-local dependency restriction violated"
+  },
+  {
+   "rule": "DEP-004",
+   "status": "PASS",
+   "summary": "all 8 binary packages are installable from the Stable-only archive"
+  }
+ ],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:49c0fed40268b32ccb7af9f27df70d4288dcb228b94afd88bc3fa5b8a5b79595",
+   "file": "atril-common_1.28.10-2menta1~ubuntu26.04_all.deb",
+   "package": "atril-common",
+   "sha256": "2261786f0ee219e3ceb0c74d09e2b946d6f0fe48067f5b269c84c19979f800c9",
+   "size": 1040396,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-49c0fed40268b32c/atril-common_1.28.10-2menta1.ubuntu26.04_all.deb",
+   "version": "1.28.10-2menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:49c0fed40268b32ccb7af9f27df70d4288dcb228b94afd88bc3fa5b8a5b79595",
+   "file": "atril_1.28.10-2menta1~ubuntu26.04_amd64.deb",
+   "package": "atril",
+   "sha256": "0cf5dd9c212af72fa7a3283cfe0c9d00008630dafa29114079dc12294458990f",
+   "size": 178096,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-49c0fed40268b32c/atril_1.28.10-2menta1.ubuntu26.04_amd64.deb",
+   "version": "1.28.10-2menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:49c0fed40268b32ccb7af9f27df70d4288dcb228b94afd88bc3fa5b8a5b79595",
+   "file": "gir1.2-atrildocument-1.5.0_1.28.10-2menta1~ubuntu26.04_amd64.deb",
+   "package": "gir1.2-atrildocument-1.5.0",
+   "sha256": "262ede9b07b292d1321ea0c874f6a883ab24d32c7e58fa62d20ca547ce039448",
+   "size": 23786,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-49c0fed40268b32c/gir1.2-atrildocument-1.5.0_1.28.10-2menta1.ubuntu26.04_amd64.deb",
+   "version": "1.28.10-2menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:49c0fed40268b32ccb7af9f27df70d4288dcb228b94afd88bc3fa5b8a5b79595",
+   "file": "gir1.2-atrilview-1.5.0_1.28.10-2menta1~ubuntu26.04_amd64.deb",
+   "package": "gir1.2-atrilview-1.5.0",
+   "sha256": "0effb6b3631aba14e67b3429e851c460bbed82b0e985722b875b4c4a4a7db183",
+   "size": 15992,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-49c0fed40268b32c/gir1.2-atrilview-1.5.0_1.28.10-2menta1.ubuntu26.04_amd64.deb",
+   "version": "1.28.10-2menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:49c0fed40268b32ccb7af9f27df70d4288dcb228b94afd88bc3fa5b8a5b79595",
+   "file": "libatrildocument-dev_1.28.10-2menta1~ubuntu26.04_amd64.deb",
+   "package": "libatrildocument-dev",
+   "sha256": "9e6fbe5e7b1b884bb0fecc1cc7624f14bc342e877c0b448e2a383dc0a4e3b95e",
+   "size": 89310,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-49c0fed40268b32c/libatrildocument-dev_1.28.10-2menta1.ubuntu26.04_amd64.deb",
+   "version": "1.28.10-2menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:49c0fed40268b32ccb7af9f27df70d4288dcb228b94afd88bc3fa5b8a5b79595",
+   "file": "libatrildocument3t64_1.28.10-2menta1~ubuntu26.04_amd64.deb",
+   "package": "libatrildocument3t64",
+   "sha256": "898607c92799cd59e9125cf57186c7a085f4b964729a97633cac84a19b247679",
+   "size": 165182,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-49c0fed40268b32c/libatrildocument3t64_1.28.10-2menta1.ubuntu26.04_amd64.deb",
+   "version": "1.28.10-2menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:49c0fed40268b32ccb7af9f27df70d4288dcb228b94afd88bc3fa5b8a5b79595",
+   "file": "libatrilview-dev_1.28.10-2menta1~ubuntu26.04_amd64.deb",
+   "package": "libatrilview-dev",
+   "sha256": "4b772c4bc4f5584e0ca44bcad826b3045686484786f74075fd75a05b5af0dfe6",
+   "size": 48582,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-49c0fed40268b32c/libatrilview-dev_1.28.10-2menta1.ubuntu26.04_amd64.deb",
+   "version": "1.28.10-2menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:49c0fed40268b32ccb7af9f27df70d4288dcb228b94afd88bc3fa5b8a5b79595",
+   "file": "libatrilview3t64_1.28.10-2menta1~ubuntu26.04_amd64.deb",
+   "package": "libatrilview3t64",
+   "sha256": "8e5cb4603a917f707a0970cd9aa067bc7b53bc43ae488966b7bcb3846a9ef20a",
+   "size": 120744,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-49c0fed40268b32c/libatrilview3t64_1.28.10-2menta1.ubuntu26.04_amd64.deb",
+   "version": "1.28.10-2menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "34c77324be1890738e720252d602e6f8236670ef",
+ "schema_version": 1,
+ "source_package": "atril",
+ "source_sha256": "c176c0f505fe46c305c6cd60216cde42ba680aef7bb9cc33d3b25e5a9756a315",
+ "target": "resolute",
+ "upstream_version": "1.28.10",
+ "version": "1.28.10-2menta1~ubuntu26.04"
+}

@@ -1,0 +1,108 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "272d0a62ca467a9463020f3ff2e123f15f2e53fecb8250d148871d42f9dfd172",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:22c138feda7bdd0c01238f15fbdd314580e51e7a9e9969c21fba04d7a1cc37ed",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:22c138feda7bdd0c01238f15fbdd314580e51e7a9e9969c21fba04d7a1cc37ed",
+   "file": "atril-common_1.28.10-2menta1~deb13_all.deb",
+   "package": "atril-common",
+   "sha256": "c8df6ddccbb4b64af9aa249ae428728379592ef769d8232718adc722cebf081f",
+   "size": 972868,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-22c138feda7bdd0c/atril-common_1.28.10-2menta1.deb13_all.deb",
+   "version": "1.28.10-2menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:22c138feda7bdd0c01238f15fbdd314580e51e7a9e9969c21fba04d7a1cc37ed",
+   "file": "atril_1.28.10-2menta1~deb13_amd64.deb",
+   "package": "atril",
+   "sha256": "6daaff7ca99952415d02771949bab0ac730d77ff0f6e1851fd737cb08eec424b",
+   "size": 187472,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-22c138feda7bdd0c/atril_1.28.10-2menta1.deb13_amd64.deb",
+   "version": "1.28.10-2menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:22c138feda7bdd0c01238f15fbdd314580e51e7a9e9969c21fba04d7a1cc37ed",
+   "file": "gir1.2-atrildocument-1.5.0_1.28.10-2menta1~deb13_amd64.deb",
+   "package": "gir1.2-atrildocument-1.5.0",
+   "sha256": "8c9ac037d355205c9c0ed6157fc972420c277373bc24ed3e5b583713969d7138",
+   "size": 30568,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-22c138feda7bdd0c/gir1.2-atrildocument-1.5.0_1.28.10-2menta1.deb13_amd64.deb",
+   "version": "1.28.10-2menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:22c138feda7bdd0c01238f15fbdd314580e51e7a9e9969c21fba04d7a1cc37ed",
+   "file": "gir1.2-atrilview-1.5.0_1.28.10-2menta1~deb13_amd64.deb",
+   "package": "gir1.2-atrilview-1.5.0",
+   "sha256": "cc6ba2ae3ad866a0dedf4360ee22ad374bf2b2242605df965d4fcbfbf29ecdcd",
+   "size": 23784,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-22c138feda7bdd0c/gir1.2-atrilview-1.5.0_1.28.10-2menta1.deb13_amd64.deb",
+   "version": "1.28.10-2menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:22c138feda7bdd0c01238f15fbdd314580e51e7a9e9969c21fba04d7a1cc37ed",
+   "file": "libatrildocument-dev_1.28.10-2menta1~deb13_amd64.deb",
+   "package": "libatrildocument-dev",
+   "sha256": "c11ba009598936a09d3419244395c1c8778025e295384289c4aa9befc33ee207",
+   "size": 99944,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-22c138feda7bdd0c/libatrildocument-dev_1.28.10-2menta1.deb13_amd64.deb",
+   "version": "1.28.10-2menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:22c138feda7bdd0c01238f15fbdd314580e51e7a9e9969c21fba04d7a1cc37ed",
+   "file": "libatrildocument3t64_1.28.10-2menta1~deb13_amd64.deb",
+   "package": "libatrildocument3t64",
+   "sha256": "aa8bd0b86377bb0d8ea4542c819617a9a010fea28fca63309d56727e5e1155ad",
+   "size": 176480,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-22c138feda7bdd0c/libatrildocument3t64_1.28.10-2menta1.deb13_amd64.deb",
+   "version": "1.28.10-2menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:22c138feda7bdd0c01238f15fbdd314580e51e7a9e9969c21fba04d7a1cc37ed",
+   "file": "libatrilview-dev_1.28.10-2menta1~deb13_amd64.deb",
+   "package": "libatrilview-dev",
+   "sha256": "c675fa621de74f0069e23aa6e712182fa30ee0b1869e5823cf25c48bb2afbd42",
+   "size": 57628,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-22c138feda7bdd0c/libatrilview-dev_1.28.10-2menta1.deb13_amd64.deb",
+   "version": "1.28.10-2menta1~deb13"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:22c138feda7bdd0c01238f15fbdd314580e51e7a9e9969c21fba04d7a1cc37ed",
+   "file": "libatrilview3t64_1.28.10-2menta1~deb13_amd64.deb",
+   "package": "libatrilview3t64",
+   "sha256": "8c6083c5516ab88ed255db3a65550b63f10c5be40ed9a7ada61629393d6651b9",
+   "size": 122312,
+   "source": "atril",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-22c138feda7bdd0c/libatrilview3t64_1.28.10-2menta1.deb13_amd64.deb",
+   "version": "1.28.10-2menta1~deb13"
+  }
+ ],
+ "packaging_commit": "34c77324be1890738e720252d602e6f8236670ef",
+ "schema_version": 1,
+ "source_package": "atril",
+ "source_sha256": "c176c0f505fe46c305c6cd60216cde42ba680aef7bb9cc33d3b25e5a9756a315",
+ "target": "trixie",
+ "upstream_version": "1.28.10",
+ "version": "1.28.10-2menta1~deb13"
+}
