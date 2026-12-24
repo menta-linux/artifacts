@@ -1,0 +1,86 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "c1f5e5c37e59e034eb8faf4f560956d4de248294c786db361b1dbcb5dc0fd4ea",
+ "build_environment": "resolute",
+ "build_id": "sha256:02a2695c177daf2bfac9bf26108fcae40034525ffec3aa9085562e680a286848",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:02a2695c177daf2bfac9bf26108fcae40034525ffec3aa9085562e680a286848",
+   "file": "gir1.2-matepanelapplet-4.0_1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04_amd64.deb",
+   "package": "gir1.2-matepanelapplet-4.0",
+   "sha256": "b396b4236c03a456cf5916cdb708eb3dcf3ddbf7311c7c14c44c66d5a3981f2c",
+   "size": 26762,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-02a2695c177daf2b/gir1.2-matepanelapplet-4.0_1.29.3+git20261223.t1798065178.84e92f70-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:02a2695c177daf2bfac9bf26108fcae40034525ffec3aa9085562e680a286848",
+   "file": "libmate-panel-applet-4-2_1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libmate-panel-applet-4-2",
+   "sha256": "9997405b5e59ea796b9b4e25137bb71030542055ab59dc544c3697e3ed9eadab",
+   "size": 46604,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-02a2695c177daf2b/libmate-panel-applet-4-2_1.29.3+git20261223.t1798065178.84e92f70-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:02a2695c177daf2bfac9bf26108fcae40034525ffec3aa9085562e680a286848",
+   "file": "libmate-panel-applet-dev_1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04_amd64.deb",
+   "package": "libmate-panel-applet-dev",
+   "sha256": "8f65f3788847392d383621c6f61945fc246456473dd582bf6e9f159af7339bd1",
+   "size": 30718,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-02a2695c177daf2b/libmate-panel-applet-dev_1.29.3+git20261223.t1798065178.84e92f70-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:02a2695c177daf2bfac9bf26108fcae40034525ffec3aa9085562e680a286848",
+   "file": "libmate-panel-applet-doc_1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04_all.deb",
+   "package": "libmate-panel-applet-doc",
+   "sha256": "ad1809f21704b51f8f5afded27e9c1981d2a43a8355292c8122caf5691814ce8",
+   "size": 38470,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-02a2695c177daf2b/libmate-panel-applet-doc_1.29.3+git20261223.t1798065178.84e92f70-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "all",
+   "build_id": "sha256:02a2695c177daf2bfac9bf26108fcae40034525ffec3aa9085562e680a286848",
+   "file": "mate-panel-common_1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04_all.deb",
+   "package": "mate-panel-common",
+   "sha256": "825466139585db9f2353debe5d5fd3c22cbb703fc05fd025a1dcaf747b4cf245",
+   "size": 1562414,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-02a2695c177daf2b/mate-panel-common_1.29.3+git20261223.t1798065178.84e92f70-1menta1.ubuntu26.04_all.deb",
+   "version": "1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:02a2695c177daf2bfac9bf26108fcae40034525ffec3aa9085562e680a286848",
+   "file": "mate-panel_1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04_amd64.deb",
+   "package": "mate-panel",
+   "sha256": "0375df274f678100c3b413d52eb4c377cff8ea09d0330ea37c7dc7e8774ca3c0",
+   "size": 650400,
+   "source": "mate-panel",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-02a2695c177daf2b/mate-panel_1.29.3+git20261223.t1798065178.84e92f70-1menta1.ubuntu26.04_amd64.deb",
+   "version": "1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04"
+  }
+ ],
+ "packaging_commit": "e294825086af74306101583d2b46bc7f1b49a1ee",
+ "schema_version": 1,
+ "source_package": "mate-panel",
+ "source_sha256": "357eb4bd91936761a2615cbb65d5e458886fd334c7619adcf635647485708223",
+ "target": "resolute",
+ "upstream_version": "1.29.3+git20261223.t1798065178.84e92f70",
+ "version": "1.29.3+git20261223.t1798065178.84e92f70-1menta1~ubuntu26.04"
+}
