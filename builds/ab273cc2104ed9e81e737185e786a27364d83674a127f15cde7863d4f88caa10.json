@@ -1,0 +1,31 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "d7fa8af290a16eb964cce74ed93743499cc1ef7a7ec2c1b6908ebfef08609c20",
+ "build_environment": "sid",
+ "build_id": "sha256:ab273cc2104ed9e81e737185e786a27364d83674a127f15cde7863d4f88caa10",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:ab273cc2104ed9e81e737185e786a27364d83674a127f15cde7863d4f88caa10",
+   "file": "polo_1.2.1+git20261225.t1798181125.a506fe7-1menta1_amd64.deb",
+   "package": "polo",
+   "sha256": "ec9e130b55fcfe738145de1f348f3b93b49803dc45099d0b6823b50372461338",
+   "size": 1249088,
+   "source": "polo",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-ab273cc2104ed9e8/polo_1.2.1+git20261225.t1798181125.a506fe7-1menta1_amd64.deb",
+   "version": "1.2.1+git20261225.t1798181125.a506fe7-1menta1"
+  }
+ ],
+ "packaging_commit": "7ee350e69d16f98eab55efa0fc9dc91ed3d26e31",
+ "schema_version": 1,
+ "source_package": "polo",
+ "source_sha256": "8c283e8b0fd855510493f0c79e8948e013dbb51e4b1d30ada339ae983e402657",
+ "target": "sid",
+ "upstream_version": "1.2.1+git20261225.t1798181125.a506fe7",
+ "version": "1.2.1+git20261225.t1798181125.a506fe7-1menta1"
+}
