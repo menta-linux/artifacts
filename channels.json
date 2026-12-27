@@ -2,7 +2,7 @@
  "channels": {
   "resolute": {
    "base": "resolute",
-   "snapshot": "s-1bb7311957787dd3"
+   "snapshot": "s-63e335a7f8c9fff1"
   },
   "stable": {
    "base": "trixie",
@@ -10,13 +10,13 @@
   },
   "staging": {
    "base": "trixie",
-   "snapshot": "s-07692919eb42cc98"
+   "snapshot": "s-3b040380cb88e5e1"
   },
   "unstable": {
    "base": "sid",
-   "snapshot": "s-11bae60d066c8f28"
+   "snapshot": "s-3703d1e483d32eca"
   }
  },
- "generation": 188,
+ "generation": 194,
  "schema_version": 1
 }

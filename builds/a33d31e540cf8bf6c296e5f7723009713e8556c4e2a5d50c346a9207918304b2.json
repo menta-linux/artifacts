@@ -1,0 +1,31 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "f944f837f6f62b10dda885a4e29da6e6c1ad3b105b4e152adc76fd4cfe47c016",
+ "build_environment": "sid",
+ "build_id": "sha256:a33d31e540cf8bf6c296e5f7723009713e8556c4e2a5d50c346a9207918304b2",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:a33d31e540cf8bf6c296e5f7723009713e8556c4e2a5d50c346a9207918304b2",
+   "file": "mate-clipboard_2.0.2-1menta1_amd64.deb",
+   "package": "mate-clipboard",
+   "sha256": "7b2fa909bb571f85a02697fe47dee89d10b0cbf7273b725d5961bbf218b80203",
+   "size": 74012,
+   "source": "mate-clipboard",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-a33d31e540cf8bf6/mate-clipboard_2.0.2-1menta1_amd64.deb",
+   "version": "2.0.2-1menta1"
+  }
+ ],
+ "packaging_commit": "db6777e6aed585e4b55c2921319dd3ad0b026def",
+ "schema_version": 1,
+ "source_package": "mate-clipboard",
+ "source_sha256": "d5bc8c1bfc870a2f3efe590b3631d9aaeb15f540ea4d0bbd2aded5469925f401",
+ "target": "sid",
+ "upstream_version": "2.0.2",
+ "version": "2.0.2-1menta1"
+}

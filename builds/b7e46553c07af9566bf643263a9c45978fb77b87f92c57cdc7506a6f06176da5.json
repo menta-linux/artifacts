@@ -1,0 +1,31 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "841221c126a8b58c1454a7e747c3a25a4cf9c31ada870090cdaeafa208ae4822",
+ "build_environment": "trixie-native",
+ "build_id": "sha256:b7e46553c07af9566bf643263a9c45978fb77b87f92c57cdc7506a6f06176da5",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:b7e46553c07af9566bf643263a9c45978fb77b87f92c57cdc7506a6f06176da5",
+   "file": "mate-clipboard_2.0.2-1menta1~deb13_amd64.deb",
+   "package": "mate-clipboard",
+   "sha256": "6f49a95de84a2b080a973c751a11048054d8d76b2b114f2656009ac26526a4e5",
+   "size": 69696,
+   "source": "mate-clipboard",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-b7e46553c07af956/mate-clipboard_2.0.2-1menta1.deb13_amd64.deb",
+   "version": "2.0.2-1menta1~deb13"
+  }
+ ],
+ "packaging_commit": "db6777e6aed585e4b55c2921319dd3ad0b026def",
+ "schema_version": 1,
+ "source_package": "mate-clipboard",
+ "source_sha256": "d5bc8c1bfc870a2f3efe590b3631d9aaeb15f540ea4d0bbd2aded5469925f401",
+ "target": "trixie",
+ "upstream_version": "2.0.2",
+ "version": "2.0.2-1menta1~deb13"
+}
