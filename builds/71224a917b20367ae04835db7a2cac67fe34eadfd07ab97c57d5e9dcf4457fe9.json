@@ -1,0 +1,42 @@
+{
+ "architecture": "amd64",
+ "authorization_id": "82fc6983bdf3c054d176e3c0075fdc2015267a008bdbde407a399a79f18c0c22",
+ "build_environment": "sid",
+ "build_id": "sha256:71224a917b20367ae04835db7a2cac67fe34eadfd07ab97c57d5e9dcf4457fe9",
+ "dependencies": {
+  "build_backports": [],
+  "runtime_backports": []
+ },
+ "evidence": [],
+ "packages": [
+  {
+   "architecture": "all",
+   "build_id": "sha256:71224a917b20367ae04835db7a2cac67fe34eadfd07ab97c57d5e9dcf4457fe9",
+   "file": "mate-media-common_1.29.1-1menta1_all.deb",
+   "package": "mate-media-common",
+   "sha256": "d9082eff17e408d56b98ad6834aa769cf6c3e09208a9530e173c92465078ee68",
+   "size": 174720,
+   "source": "mate-media",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-71224a917b20367a/mate-media-common_1.29.1-1menta1_all.deb",
+   "version": "1.29.1-1menta1"
+  },
+  {
+   "architecture": "amd64",
+   "build_id": "sha256:71224a917b20367ae04835db7a2cac67fe34eadfd07ab97c57d5e9dcf4457fe9",
+   "file": "mate-media_1.29.1-1menta1_amd64.deb",
+   "package": "mate-media",
+   "sha256": "0c3b170a8a671d2a9869fdfd07e795ba166fc4efbb2dd7236dd86cc7e7a02116",
+   "size": 105004,
+   "source": "mate-media",
+   "uri": "https://github.com/menta-linux/artifacts/releases/download/build-71224a917b20367a/mate-media_1.29.1-1menta1_amd64.deb",
+   "version": "1.29.1-1menta1"
+  }
+ ],
+ "packaging_commit": "567c5444586770fe01f791e3b760b2a756570a60",
+ "schema_version": 1,
+ "source_package": "mate-media",
+ "source_sha256": "b25b76d57d0349ccb3e23ecde444fe3be6f97d69e16aa39f8147b9323f1cefb9",
+ "target": "sid",
+ "upstream_version": "1.29.1",
+ "version": "1.29.1-1menta1"
+}
